@@ -10,7 +10,7 @@ Windows 下双击仓库根目录的 `Start-Kotoba.cmd`，也可直接打开 `rel
 
 ## macOS
 
-已补充 Mac 窗口、菜单及离线语音适配。在 Mac 上执行 `brew install open-jtalk`、`npm ci`、`npm run dist:mac` 可构建当前架构的 DMG/ZIP。语音引擎随包集成，使用者无需安装语音包。当前尚未经真实 Mac 验证；详细构建、签名与验收步骤见 [macOS 说明](docs/macOS.md)。
+已补充 Mac 窗口、菜单及离线语音适配。在 Mac 上执行 `brew install open-jtalk`、`npm ci`、`npm run dist:mac` 可构建当前架构的 DMG/ZIP。语音引擎随包集成，使用者无需安装语音包。已在 GitHub Actions 的 Apple 芯片及 Intel Mac 上通过语音与逻辑测试并生成安装包，尚未完成手工界面验收和 Apple 公证；详细构建、签名与验收步骤见 [macOS 说明](docs/macOS.md)。
 
 ## 开发与构建
 

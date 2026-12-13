@@ -1,6 +1,6 @@
 # macOS 构建与验证
 
-已添加 macOS 代码适配及独立打包配置。当前开发环境是 Windows，尚未在真实 Mac 上验证，也尚未生成 Mac 安装包。
+已在 GitHub Actions 的 Apple 芯片和 Intel Mac 构建机上分别生成 DMG/ZIP，并通过真实 Open JTalk 离线合成、取消、缓存及应用逻辑测试。尚未完成手工界面验收和 Apple 公证。
 
 ## 在 Mac 上构建
 
@@ -51,3 +51,7 @@ bash Build-Mac.command
 脚本要求已安装 Node.js 和 Homebrew，会安装构建用 Open JTalk 并生成当前芯片架构的 DMG/ZIP，完成后打开 release 目录。构建过程需要网络；生成的软件离线运行。
 
 如果使用 GitHub，将项目放到你自己的仓库后，在 Actions 中手动运行 **Build Mac packages**。工作流分别使用 Apple 芯片及 Intel Mac 构建机，在 Artifacts 中提供对应 DMG/ZIP。当前只创建了本地工作流文件，尚未上传源码或启动云端任务。
+
+## 本次构建产物
+
+[构建记录](https://github.com/absdog/Japanese-Learning/actions/runs/49084840596) 中两个架构均成功。下载到本机的安装包分别位于 `release/macOS-arm64/`（M 系列芯片）和 `release/macOS-x64/`（Intel）。Apple 公证尚未配置。
