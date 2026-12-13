@@ -1,4 +1,4 @@
-# 言葉 Kotoba
+# Japanese-Learning · 言葉 Kotoba
 
 以语法为主的离线日语学习桌面应用初版。Electron + Vue 3 + Vite，无服务端，数据保存在本机 JSON 文件。
 
