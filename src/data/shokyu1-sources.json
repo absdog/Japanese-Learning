@@ -1,0 +1,1002 @@
+{
+  "book": "标准日本语 第二版 初级上",
+  "inputFiles": 125,
+  "pages": [
+    {
+      "id": "p001",
+      "file": "QQ图片20261213004044.jpg",
+      "sha256": "9c447642b3a9a778d289ee93e790cf8e8738af5c8bf3b4ff8506efe5e1efa309",
+      "chapter": 1,
+      "bookPage": 22,
+      "kind": "basic"
+    },
+    {
+      "id": "p002",
+      "file": "QQ图片20261213004119.jpg",
+      "sha256": "f4b915300627a3e93658f10730516c92423b830a9409659332e4b5463e1c40e3",
+      "chapter": 1,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p003",
+      "file": "QQ图片20261213004123.jpg",
+      "sha256": "8dd092f81ae0011028e2d8057253a05cc1826b2e3224eeefb9661049eb036e9c",
+      "chapter": 1,
+      "bookPage": 27,
+      "kind": "grammar"
+    },
+    {
+      "id": "p004",
+      "file": "QQ图片20261213004128.jpg",
+      "sha256": "a1ade6abf1a49a8dc94034f3e51d4b22f54b3ed70e41575f00c175384fef6610",
+      "chapter": 1,
+      "bookPage": 31,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p005",
+      "file": "QQ图片20261213004135.jpg",
+      "sha256": "79d13366cd02c8788fdd86825398530f04c4ba47742a783c523e0b9e7beeb6be",
+      "chapter": 2,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p007",
+      "file": "QQ图片20261213004144.jpg",
+      "sha256": "0434561ee8242312d1fd55c33d4766941a4616e4c32bc62b4edef87be3a49386",
+      "chapter": 2,
+      "bookPage": 32,
+      "kind": "grammar"
+    },
+    {
+      "id": "p008",
+      "file": "QQ图片20261213004147.jpg",
+      "sha256": "91c38d66e8d63ab4fa1633616bf0ca65bea43c37d3430df5e477ce7f091f3800",
+      "chapter": 2,
+      "bookPage": 36,
+      "kind": "grammar"
+    },
+    {
+      "id": "p009",
+      "file": "QQ图片20261213004151.jpg",
+      "sha256": "cc15d9b597c33b71bf5e181b983eafdf2ffc5ed9c38800cd5b151469f2b06591",
+      "chapter": 2,
+      "bookPage": 34,
+      "kind": "grammar"
+    },
+    {
+      "id": "p010",
+      "file": "QQ图片20261213004155.jpg",
+      "sha256": "2928bb751e440cdf13422242100d0e711a34a26ac6d179b1adb883236817910e",
+      "chapter": 2,
+      "bookPage": 41,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p011",
+      "file": "QQ图片20261213004200.jpg",
+      "sha256": "27cd18828418e40acbbf9f3b42590f5ee8bd1682d03972c82d3d57acd5543ea5",
+      "chapter": 2,
+      "bookPage": 37,
+      "kind": "grammar"
+    },
+    {
+      "id": "p012",
+      "file": "QQ图片20261213004204.jpg",
+      "sha256": "ae3de564771a8222d7f8507f2271de3994d44a63761feda5b7d7dab9f0786fe9",
+      "chapter": 3,
+      "bookPage": 42,
+      "kind": "grammar"
+    },
+    {
+      "id": "p013",
+      "file": "QQ图片20261213004208.jpg",
+      "sha256": "5502fa13bb66c552b98d23b900d4dbbd3c1df10e6ef3623f966c159fcb985a55",
+      "chapter": 3,
+      "bookPage": 43,
+      "kind": "grammar"
+    },
+    {
+      "id": "p014",
+      "file": "QQ图片20261213004212.jpg",
+      "sha256": "c3380ac5140b479a4119800c8b5f6f6c861e3683502635d2f2761f6062db070b",
+      "chapter": 3,
+      "bookPage": 44,
+      "kind": "grammar"
+    },
+    {
+      "id": "p015",
+      "file": "QQ图片20261213004216.jpg",
+      "sha256": "8b9349bd6c2c253066e041bf4ce8f51726835ff396cd0ca13a40a8a173dc695d",
+      "chapter": 3,
+      "bookPage": 47,
+      "kind": "grammar"
+    },
+    {
+      "id": "p016",
+      "file": "QQ图片20261213004219.jpg",
+      "sha256": "f1edb1bf9c37199bbcb4f99d9395d93002299101da56f75ce1df2d2904893cf0",
+      "chapter": 4,
+      "bookPage": 52,
+      "kind": "basic"
+    },
+    {
+      "id": "p017",
+      "file": "QQ图片20261213004223.jpg",
+      "sha256": "25477ed7bef11f9496ce831b9834aa17164f34a3449ec5d4f9a709aed3154940",
+      "chapter": 3,
+      "bookPage": 51,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p018",
+      "file": "QQ图片20261213004227.jpg",
+      "sha256": "4f70b24601465cc5fa7448eea7829429aeeeda5d6c9d77f127e400447f471fb7",
+      "chapter": 4,
+      "bookPage": 54,
+      "kind": "grammar"
+    },
+    {
+      "id": "p019",
+      "file": "QQ图片20261213004231.jpg",
+      "sha256": "fa5dd3405ffd8a27d3ca8f0c06d27ed1e601b3fad06d3bd234886fe326cc6359",
+      "chapter": 4,
+      "bookPage": 53,
+      "kind": "grammar"
+    },
+    {
+      "id": "p020",
+      "file": "QQ图片20261213004234.jpg",
+      "sha256": "6af756235cfe00c48e7c80658121a7b350b91a2105d505d44f143da0b1e554c9",
+      "chapter": 4,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p021",
+      "file": "QQ图片20261213004239.jpg",
+      "sha256": "3793d768031f88cdb09c71cd20d478ce6c970749f5964ba6b3fe4750d902a9a0",
+      "chapter": 4,
+      "bookPage": 61,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p022",
+      "file": "QQ图片20261213004243.jpg",
+      "sha256": "df9d84a3866407a43cace88b3e007e320a1b67eee80a331b2104a0c4139f3212",
+      "chapter": 5,
+      "bookPage": 68,
+      "kind": "grammar"
+    },
+    {
+      "id": "p023",
+      "file": "QQ图片20261213004247.jpg",
+      "sha256": "0d4f07a7d971425d57d432d22487ec65c1f0b3b13f4f51e48a833b9c9f333329",
+      "chapter": 5,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p024",
+      "file": "QQ图片20261213004251.jpg",
+      "sha256": "7c046caaff92b44b17d5f1d99a114a7725b792c9b4064faff6ed9314e3a628ca",
+      "chapter": 5,
+      "bookPage": 70,
+      "kind": "grammar"
+    },
+    {
+      "id": "p025",
+      "file": "QQ图片20261213004255.jpg",
+      "sha256": "d0ffa3ba5bf31c5ab34a33a9261991f6b8f1b103a72555da95c3da073ac7da18",
+      "chapter": 5,
+      "bookPage": 72,
+      "kind": "grammar"
+    },
+    {
+      "id": "p026",
+      "file": "QQ图片20261213004300.jpg",
+      "sha256": "98688740dd2645539578718e4b5bfa16f5ea75882ed18f7a9d151293e43a925c",
+      "chapter": 5,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p027",
+      "file": "QQ图片20261213004305.jpg",
+      "sha256": "fe44c41b16a1b3e27380327ddc205082dc261b12e0f1b20357739845dbce02b3",
+      "chapter": 5,
+      "bookPage": 77,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p028",
+      "file": "QQ图片20261213004309.jpg",
+      "sha256": "3b4c954c8961ab78b37cddbb18bc51487e27ebe8a33ae515c6c8434b42f81bb0",
+      "chapter": 6,
+      "bookPage": 79,
+      "kind": "grammar"
+    },
+    {
+      "id": "p029",
+      "file": "QQ图片20261213004312.jpg",
+      "sha256": "45092a40401535fa7c7da548c2be3f3347bea7a7b04337915ee874e1d0e7d12a",
+      "chapter": 6,
+      "bookPage": 78,
+      "kind": "basic"
+    },
+    {
+      "id": "p030",
+      "file": "QQ图片20261213004317.jpg",
+      "sha256": "cc52b965f6fdf44c8a3345fe7c7aac679844b211c19a0ecf4f2dc4ad91120bee",
+      "chapter": 6,
+      "bookPage": 82,
+      "kind": "grammar"
+    },
+    {
+      "id": "p031",
+      "file": "QQ图片20261213004321.jpg",
+      "sha256": "93c0fcb21e314c4e1a1a35e09c2e72153ede49b9f219736d8adc4bceba6544c0",
+      "chapter": 6,
+      "bookPage": 80,
+      "kind": "grammar"
+    },
+    {
+      "id": "p032",
+      "file": "QQ图片20261213004325.jpg",
+      "sha256": "b9a6e5a4b8560ac71d802bc3a4671c6743c728996751c59dbd36e92685cc75d4",
+      "chapter": 6,
+      "bookPage": 87,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p033",
+      "file": "QQ图片20261213004329.jpg",
+      "sha256": "e27156bfe2258146745f447f388080c02fa21f0421b111a74ace543454d82986",
+      "chapter": 7,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p034",
+      "file": "QQ图片20261213004333.jpg",
+      "sha256": "6e1e57571106d0cc27e72f2b394c950dea8715f22a65409f0f141081167d465d",
+      "chapter": 7,
+      "bookPage": 89,
+      "kind": "grammar"
+    },
+    {
+      "id": "p035",
+      "file": "QQ图片20261213004338.jpg",
+      "sha256": "64830d18a2029e3c5f642c220d1ba589c4965537b6d33743ceabdb645f96dce7",
+      "chapter": 7,
+      "bookPage": 88,
+      "kind": "grammar"
+    },
+    {
+      "id": "p036",
+      "file": "QQ图片20261213004343.jpg",
+      "sha256": "1b87e730ecd7eda3dbfab42125d4f5d4b6fd58fdabf2bb52bd0a041ee4c01185",
+      "chapter": 7,
+      "bookPage": 93,
+      "kind": "grammar"
+    },
+    {
+      "id": "p037",
+      "file": "QQ图片20261213004346.jpg",
+      "sha256": "507ed08cc41cda594e0a8e0e2c9c4069868a4e52a201bddee867d84b65ee81d9",
+      "chapter": 7,
+      "bookPage": 97,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p038",
+      "file": "QQ图片20261213004351.jpg",
+      "sha256": "42c0c0c034f6249b0a5f81ad32d37ddebcf02bb67b25ed12e7252ce977ccdeba",
+      "chapter": 8,
+      "bookPage": 98,
+      "kind": "grammar"
+    },
+    {
+      "id": "p039",
+      "file": "QQ图片20261213004355.jpg",
+      "sha256": "6d7f61b2ac5625dd0a4ef9c06566b4928a59e4e59eccc58b6612a05cd52dc51c",
+      "chapter": 8,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p040",
+      "file": "QQ图片20261213004400.jpg",
+      "sha256": "a01e8735f95dfa1f918457c9f8fef09f6f44fa0a5714ef619aa31558c779beeb",
+      "chapter": 8,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p041",
+      "file": "QQ图片20261213004405.jpg",
+      "sha256": "a824eed8582a2d190174105998114693f29a5d3b62495f63a871677c515c3430",
+      "chapter": 8,
+      "bookPage": 100,
+      "kind": "grammar"
+    },
+    {
+      "id": "p042",
+      "file": "QQ图片20261213004408.jpg",
+      "sha256": "3989324c38b133999ac23a95832a4c8c0d1ebd5522c284d815d961807c70270c",
+      "chapter": 9,
+      "bookPage": 114,
+      "kind": "grammar"
+    },
+    {
+      "id": "p043",
+      "file": "QQ图片20261213004413.jpg",
+      "sha256": "c7ce37f8c49ae19e434c3cd5417060ee3a1876bef7b49b3d6ddec6e3a2ebe3cc",
+      "chapter": 8,
+      "bookPage": 107,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p044",
+      "file": "QQ图片20261213004417.jpg",
+      "sha256": "72d9cf2872229892d27b5cbc62843c773028dcbe842dbb0490895b335cc9f01d",
+      "chapter": 9,
+      "bookPage": 116,
+      "kind": "grammar"
+    },
+    {
+      "id": "p045",
+      "file": "QQ图片20261213004420.jpg",
+      "sha256": "ca714caddbac8ac2a7c28326fba4b4f68c5a8684ab4d2539995b7696453a1212",
+      "chapter": 9,
+      "bookPage": 115,
+      "kind": "grammar"
+    },
+    {
+      "id": "p047",
+      "file": "QQ图片20261213004427.jpg",
+      "sha256": "1d28c5608263cfa375da0566a3deb4b87543392c88dbf4e2b7920dadd8f326e6",
+      "chapter": 9,
+      "bookPage": 119,
+      "kind": "grammar"
+    },
+    {
+      "id": "p048",
+      "file": "QQ图片20261213004431.jpg",
+      "sha256": "344ce3f6c0f3b57a27f0886a182c5fa50ab7798b94a82e65d3b71b7142ec9abf",
+      "chapter": 9,
+      "bookPage": 123,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p049",
+      "file": "QQ图片20261213004434.jpg",
+      "sha256": "e28034dfb9391d100dac8a2460cf93ea00fb39111ea20c94e52081fc61675985",
+      "chapter": 10,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p050",
+      "file": "QQ图片20261213004438.jpg",
+      "sha256": "5196315097242edb4371bacd9d4c6fcbd0d3b75a455278c41ff8533c45b1ec34",
+      "chapter": 10,
+      "bookPage": 126,
+      "kind": "grammar"
+    },
+    {
+      "id": "p051",
+      "file": "QQ图片20261213004441.jpg",
+      "sha256": "e5fdbfb756990ef4052dea318c4104797c3d868027ee97227382b3dbe3d447e1",
+      "chapter": 10,
+      "bookPage": 125,
+      "kind": "grammar"
+    },
+    {
+      "id": "p052",
+      "file": "QQ图片20261213004444.jpg",
+      "sha256": "9d88aa691c1d348a4b8a21ba13e1466b64680fd6c81874360a85163be7125aeb",
+      "chapter": 10,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p053",
+      "file": "QQ图片20261213004449.jpg",
+      "sha256": "5354ca22f1b4409b3f706317f4cb31187aaca5fdc165b7bdf8b36ef2b57edd01",
+      "chapter": 10,
+      "bookPage": 127,
+      "kind": "grammar"
+    },
+    {
+      "id": "p054",
+      "file": "QQ图片20261213004452.jpg",
+      "sha256": "393217d665c063f0109d43bb34a8b80793040aa945d5deaad140fbe559003173",
+      "chapter": 11,
+      "bookPage": 134,
+      "kind": "grammar"
+    },
+    {
+      "id": "p055",
+      "file": "QQ图片20261213004455.jpg",
+      "sha256": "a793e1b331882bdd13087350977d5680e8f7e8ca31834bc15f8d38c9349eb120",
+      "chapter": 10,
+      "bookPage": 133,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p056",
+      "file": "QQ图片20261213004459.jpg",
+      "sha256": "d8eaf80358c187a6927859d425474da30f95ef46c87ab5b2c0475cecc28bc8a2",
+      "chapter": 11,
+      "bookPage": 135,
+      "kind": "grammar"
+    },
+    {
+      "id": "p057",
+      "file": "QQ图片20261213004503.jpg",
+      "sha256": "2a1552aeac651cf4e1450f6a3d23d7fb8d4b15179b3770bdf580afb7ec5abdf1",
+      "chapter": 11,
+      "bookPage": 136,
+      "kind": "grammar"
+    },
+    {
+      "id": "p058",
+      "file": "QQ图片20261213004507.jpg",
+      "sha256": "c39429df11023be6e17fc2a4d5a882fcbdc586d1e82ed7673752e090b576e90f",
+      "chapter": 11,
+      "bookPage": 139,
+      "kind": "grammar"
+    },
+    {
+      "id": "p059",
+      "file": "QQ图片20261213004511.jpg",
+      "sha256": "64b1c1497643aaabd36f32591d84ed96c7439ea0bbe9b591ef7b6b73763099b2",
+      "chapter": 11,
+      "bookPage": 143,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p060",
+      "file": "QQ图片20261213004514.jpg",
+      "sha256": "372c4f6cf19faae8a3283d79a20e3b54f863b4c72db2c0b66ac61ab2e0fce9fd",
+      "chapter": 12,
+      "bookPage": 144,
+      "kind": "grammar"
+    },
+    {
+      "id": "p061",
+      "file": "QQ图片20261213004517.jpg",
+      "sha256": "6fc496202528e58d17ac70fbb729fa42b2e47b844dd43dcfe1285438069af818",
+      "chapter": 12,
+      "bookPage": 145,
+      "kind": "grammar"
+    },
+    {
+      "id": "p062",
+      "file": "QQ图片20261213004521.jpg",
+      "sha256": "0a24e08da000f67fc795537aa17a2c75d9a4f17b1d5c0d2fd4b741572a514a9a",
+      "chapter": 12,
+      "bookPage": 149,
+      "kind": "grammar"
+    },
+    {
+      "id": "p063",
+      "file": "QQ图片20261213004524.jpg",
+      "sha256": "fa5071de93b58de32f19509c0cfae838c41c1a63a9c83db2027419de06fa20a4",
+      "chapter": 12,
+      "bookPage": 146,
+      "kind": "grammar"
+    },
+    {
+      "id": "p064",
+      "file": "QQ图片20261213004528.jpg",
+      "sha256": "b493b9dfe950c6ad754299f238ea69d5082a7015d8e90e1c48650b1b04a665f8",
+      "chapter": 13,
+      "bookPage": 160,
+      "kind": "grammar"
+    },
+    {
+      "id": "p065",
+      "file": "QQ图片20261213004532.jpg",
+      "sha256": "4f832016a2c3cca074d57c784a01ebc01c6e659e8bec426aec4da77de107d407",
+      "chapter": 12,
+      "bookPage": 153,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p066",
+      "file": "QQ图片20261213004535.jpg",
+      "sha256": "bc267acade5c4ab64a01900eaf6a91a8e2d1be8e433a146e0a332290feef8ab5",
+      "chapter": 13,
+      "bookPage": 161,
+      "kind": "grammar"
+    },
+    {
+      "id": "p067",
+      "file": "QQ图片20261213004538.jpg",
+      "sha256": "ba40cf0c5bad061a688a84a40fcd55342d5acc3f1c1fdd596574a935edb5d876",
+      "chapter": 13,
+      "bookPage": 162,
+      "kind": "grammar"
+    },
+    {
+      "id": "p068",
+      "file": "QQ图片20261213004542.jpg",
+      "sha256": "ae62d6b49c1702ffa6de643fb620f468f8228f5a8fdab0ea0d9f6f1e1f3ad3d5",
+      "chapter": 13,
+      "bookPage": 163,
+      "kind": "grammar"
+    },
+    {
+      "id": "p069",
+      "file": "QQ图片20261213004546.jpg",
+      "sha256": "6f83a2e6e73039ac5cfac015bf7158f4d769fad4c7287eff981a3621fbbcc852",
+      "chapter": 13,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p070",
+      "file": "QQ图片20261213004549.jpg",
+      "sha256": "30d2d47ce3d31a29f56d769b0d33813cecebb0d8fc36b879be7fca0989aa77b9",
+      "chapter": 14,
+      "bookPage": 170,
+      "kind": "grammar"
+    },
+    {
+      "id": "p071",
+      "file": "QQ图片20261213004553.jpg",
+      "sha256": "1e5b4e24fb8a59fb31bae75ffbc7c67452ca6a79f40e0e892386a56070b0f927",
+      "chapter": 13,
+      "bookPage": 169,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p072",
+      "file": "QQ图片20261213004555.jpg",
+      "sha256": "e7c8db693f9438da158aea8dab93614371888c08e0ba7c7f3831cd85b131e0f5",
+      "chapter": 14,
+      "bookPage": 172,
+      "kind": "grammar"
+    },
+    {
+      "id": "p073",
+      "file": "QQ图片20261213004605.jpg",
+      "sha256": "cc0a2e9c04881fcc6dd39b67dd5da5662652a08937ca45929116cece952bc347",
+      "chapter": 14,
+      "bookPage": 171,
+      "kind": "grammar"
+    },
+    {
+      "id": "p074",
+      "file": "QQ图片20261213004619.jpg",
+      "sha256": "2263770c834a55b05eeda4b6e884dd9e5c4dcf1d4559dc58372d441a53c37e03",
+      "chapter": 14,
+      "bookPage": 179,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p075",
+      "file": "QQ图片20261213004623.jpg",
+      "sha256": "bcd718bba964821883a6da5ce48add44e059d396cd99450bb505c9aac155f76b",
+      "chapter": 14,
+      "bookPage": 175,
+      "kind": "grammar"
+    },
+    {
+      "id": "p076",
+      "file": "QQ图片20261213004626.jpg",
+      "sha256": "fa258d08a38dfe8fa9daf47ab57e8b2bb2e8f9d890fb5855278a407e10cc2822",
+      "chapter": 15,
+      "bookPage": 181,
+      "kind": "grammar"
+    },
+    {
+      "id": "p077",
+      "file": "QQ图片20261213004630.jpg",
+      "sha256": "dc523c46c8e1135b55c335bc5fe5abc8ed7992f701959b2675b1a941f4e2cf2f",
+      "chapter": 15,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p078",
+      "file": "QQ图片20261213004634.jpg",
+      "sha256": "88ebfd3bdd7d5d36f1c843a5da9acf6e940c8ffaa7117dd5c111d030dbf2b17a",
+      "chapter": 15,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p079",
+      "file": "QQ图片20261213004637.jpg",
+      "sha256": "c0bced2642cfd89d4264dd5788a800d2676e7d23968a23f2b4477d7f6a1ae390",
+      "chapter": 15,
+      "bookPage": 182,
+      "kind": "grammar"
+    },
+    {
+      "id": "p080",
+      "file": "QQ图片20261213004641.jpg",
+      "sha256": "211516a2ba3374d17e96603083fb08d1fa28f65a885dae795dde8440cf44b96e",
+      "chapter": 16,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p081",
+      "file": "QQ图片20261213004645.jpg",
+      "sha256": "d421b107a45b6e0ae0b672c61ac42a4d7f44de60885844b27776b832a44fbbf2",
+      "chapter": 15,
+      "bookPage": 189,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p082",
+      "file": "QQ图片20261213004648.jpg",
+      "sha256": "89f7b2afb771cc9347ec78a4b13cba7542903190fcf9b2fa75d45a0cc8ef452e",
+      "chapter": 16,
+      "bookPage": 191,
+      "kind": "grammar"
+    },
+    {
+      "id": "p083",
+      "file": "QQ图片20261213004652.jpg",
+      "sha256": "f6f27c00b4184fb24874640f7bfee5f676b0b834cbddec428b6fafad91c848f7",
+      "chapter": 16,
+      "bookPage": 192,
+      "kind": "grammar"
+    },
+    {
+      "id": "p084",
+      "file": "QQ图片20261213004656.jpg",
+      "sha256": "fa24bfd7e73f93cdd91f1eedc01a99bfd27e579637bb823b3cb65e8055f25771",
+      "chapter": 16,
+      "bookPage": 195,
+      "kind": "grammar"
+    },
+    {
+      "id": "p085",
+      "file": "QQ图片20261213004700.jpg",
+      "sha256": "e4edffc37b95c566819914a2580b8f831979aabdb1d3710491345db6b5bd166b",
+      "chapter": 16,
+      "bookPage": 199,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p086",
+      "file": "QQ图片20261213004703.jpg",
+      "sha256": "69e56c9992c9a5242f361bdd0940ee5cb4862a0626650e03dd9a3c07e546bbee",
+      "chapter": 17,
+      "bookPage": 206,
+      "kind": "grammar"
+    },
+    {
+      "id": "p087",
+      "file": "QQ图片20261213004707.jpg",
+      "sha256": "4d4b72155cf36da1ca0197a07722253e0dc5cc80f0adf72874047e889d05b870",
+      "chapter": 17,
+      "bookPage": 207,
+      "kind": "grammar"
+    },
+    {
+      "id": "p088",
+      "file": "QQ图片20261213004710.jpg",
+      "sha256": "111e12ff4cb683944c2e763a3a15e3380586685c91a71d2c675c497a5a1d828b",
+      "chapter": 17,
+      "bookPage": 208,
+      "kind": "grammar"
+    },
+    {
+      "id": "p089",
+      "file": "QQ图片20261213004713.jpg",
+      "sha256": "68596930a0b31a739ff0244c5167e152eaab27456067976a1b0ed0dbb3f0a719",
+      "chapter": 17,
+      "bookPage": 211,
+      "kind": "grammar"
+    },
+    {
+      "id": "p090",
+      "file": "QQ图片20261213004716.jpg",
+      "sha256": "1fdc827254b3ffa6fc4a1daf3aefaf74faa9b6ad7cb3301c4c737d6374407ed2",
+      "chapter": 18,
+      "bookPage": 216,
+      "kind": "grammar"
+    },
+    {
+      "id": "p091",
+      "file": "QQ图片20261213004719.jpg",
+      "sha256": "253e7a203ecba98ffe2785702f6da3bac6f9392fd273e529fd2582e449ceeadc",
+      "chapter": 17,
+      "bookPage": 215,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p092",
+      "file": "QQ图片20261213004722.jpg",
+      "sha256": "9be5eb6124d4628a8c7a65e2b78c28097f80598a94930f2ea1e5a247d02dfdcd",
+      "chapter": 18,
+      "bookPage": 217,
+      "kind": "grammar"
+    },
+    {
+      "id": "p093",
+      "file": "QQ图片20261213004726.jpg",
+      "sha256": "7ffabfd4b03b90b443d2b3bf8637096e401100a4a9e6b6193796614085bcaea3",
+      "chapter": 18,
+      "bookPage": 218,
+      "kind": "grammar"
+    },
+    {
+      "id": "p094",
+      "file": "QQ图片20261213004729.jpg",
+      "sha256": "b903af713e0b40b4e5a4c819bd84fd8518649b4413e8fc4401ce350befc166c1",
+      "chapter": 18,
+      "bookPage": 225,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p095",
+      "file": "QQ图片20261213004733.jpg",
+      "sha256": "241e985f6d25af0f73d9d92c59ba6cc8426e4e412e75ae9ba9a7c181a0353935",
+      "chapter": 19,
+      "bookPage": 226,
+      "kind": "grammar"
+    },
+    {
+      "id": "p096",
+      "file": "QQ图片20261213004737.jpg",
+      "sha256": "77571b6aac5ae4e05901607f56e336864fb57d20bee0a8f738758b600492f33e",
+      "chapter": 18,
+      "bookPage": 221,
+      "kind": "grammar"
+    },
+    {
+      "id": "p097",
+      "file": "QQ图片20261213004740.jpg",
+      "sha256": "3e138842569e465aa6effbdd53cc50965d5b8a55f882f1a94bf68c153d2d4672",
+      "chapter": 19,
+      "bookPage": 227,
+      "kind": "grammar"
+    },
+    {
+      "id": "p098",
+      "file": "QQ图片20261213004755.jpg",
+      "sha256": "dde4e6a60b9937d49c486d13d2afc2e4900519ecad0c94ca41fb26e7eb2c1d01",
+      "chapter": 19,
+      "bookPage": 228,
+      "kind": "grammar"
+    },
+    {
+      "id": "p099",
+      "file": "QQ图片20261213004759.jpg",
+      "sha256": "793be0700af67dcba6ad80956e9415850734e19009b2ba0bf798a0e05bdf9e4d",
+      "chapter": 19,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p100",
+      "file": "QQ图片20261213004805.jpg",
+      "sha256": "8466c3566f2b96e83eb22cd2daf176ac400a9c23c615976284cad3275dd60330",
+      "chapter": 19,
+      "bookPage": 235,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p101",
+      "file": "QQ图片20261213004809.jpg",
+      "sha256": "f6885296d5def07e20ec4267a594db9a38bf2da388ee7cc564a80b11579c665d",
+      "chapter": 20,
+      "bookPage": 236,
+      "kind": "grammar"
+    },
+    {
+      "id": "p102",
+      "file": "QQ图片20261213004813.jpg",
+      "sha256": "e1f830b8f215286c30caec741617991dbaffb2acc2a1fb9173631b6f893af853",
+      "chapter": 20,
+      "bookPage": 237,
+      "kind": "grammar"
+    },
+    {
+      "id": "p103",
+      "file": "QQ图片20261213004818.jpg",
+      "sha256": "80fcca1c332e8fb82346143a26bd4e9a813e2be73bed43838bb103e0b3090d41",
+      "chapter": 20,
+      "bookPage": 238,
+      "kind": "grammar"
+    },
+    {
+      "id": "p104",
+      "file": "QQ图片20261213004822.jpg",
+      "sha256": "aa70550ab11e46fbfcfd103c8ea19f444136764944de419621a8a8a569973c79",
+      "chapter": 20,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p105",
+      "file": "QQ图片20261213004826.jpg",
+      "sha256": "cef2b111345755b8860b1d436cafe18184007c7d92f1d38364f44f0ab98f27c5",
+      "chapter": 20,
+      "bookPage": 245,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p106",
+      "file": "QQ图片20261213004829.jpg",
+      "sha256": "7cce2cb9dfcee7979d5d848e5fb714c868a359ee339c8eb24f273b0d42a159bb",
+      "chapter": 21,
+      "bookPage": 252,
+      "kind": "grammar"
+    },
+    {
+      "id": "p107",
+      "file": "QQ图片20261213004833.jpg",
+      "sha256": "a0d02d77eec493ed9507e8fabc49fe0f8a90fbcf0e70ced97eef4494d2fb236d",
+      "chapter": 21,
+      "bookPage": 253,
+      "kind": "grammar"
+    },
+    {
+      "id": "p108",
+      "file": "QQ图片20261213004836.jpg",
+      "sha256": "2c0b7309b38c7385c801a55a0328bf96a053004c69c3a6d4ab821be567edec42",
+      "chapter": 21,
+      "bookPage": 254,
+      "kind": "grammar"
+    },
+    {
+      "id": "p109",
+      "file": "QQ图片20261213004839.jpg",
+      "sha256": "db4c4775e13744320c78b9f15bb195f1becb82393866c69f0aedf6c6beabd898",
+      "chapter": 21,
+      "bookPage": 257,
+      "kind": "grammar"
+    },
+    {
+      "id": "p110",
+      "file": "QQ图片20261213004842.jpg",
+      "sha256": "57fdeeae39580a394b96a6515418b18e767cc2797da4694c460c065d2e231210",
+      "chapter": 21,
+      "bookPage": 261,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p111",
+      "file": "QQ图片20261213004847.jpg",
+      "sha256": "2975855f552e0631d6f55043fd9a12ee71e0274b069a79e0e92ac296aa59ca8e",
+      "chapter": 22,
+      "bookPage": 262,
+      "kind": "grammar"
+    },
+    {
+      "id": "p112",
+      "file": "QQ图片20261213004850.jpg",
+      "sha256": "1bf2d5bbacf17d6920adc21d2c42146a6631cd09330a29fb0a3c0cc07ade05c1",
+      "chapter": 22,
+      "bookPage": 264,
+      "kind": "grammar"
+    },
+    {
+      "id": "p113",
+      "file": "QQ图片20261213004854.jpg",
+      "sha256": "9afa317475274c5cf0fd4b6bc9c05ed5e08e2c137bdd1e04918414a3b5c67a68",
+      "chapter": 22,
+      "bookPage": 263,
+      "kind": "grammar"
+    },
+    {
+      "id": "p114",
+      "file": "QQ图片20261213004857.jpg",
+      "sha256": "c1729aa56709e2d0d780417b23cbf684a7a34a78b67661cfb4aea49e451136bf",
+      "chapter": 22,
+      "bookPage": 271,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p115",
+      "file": "QQ图片20261213004900.jpg",
+      "sha256": "1909cd474ba09ad7b7194f4e0b3e8dc5f32df8491e3d7ce276dd1f44a5576fe5",
+      "chapter": 22,
+      "bookPage": null,
+      "kind": "grammar"
+    },
+    {
+      "id": "p116",
+      "file": "QQ图片20261213004903.jpg",
+      "sha256": "4d9470113cc2385baa0d1228c198d8dbbb41b1ba398a1ed57d370af131072b12",
+      "chapter": 23,
+      "bookPage": 273,
+      "kind": "grammar"
+    },
+    {
+      "id": "p117",
+      "file": "QQ图片20261213004907.jpg",
+      "sha256": "fc7362377cec10268309b5c71d452455ebe549c2d132da7c3d840f24948e71c4",
+      "chapter": 23,
+      "bookPage": 272,
+      "kind": "grammar"
+    },
+    {
+      "id": "p118",
+      "file": "QQ图片20261213004910.jpg",
+      "sha256": "6002249c01b35541cac1a5e17c56de88910f7f4e1ee27db0661b2037ae8fb05b",
+      "chapter": 23,
+      "bookPage": 274,
+      "kind": "grammar"
+    },
+    {
+      "id": "p119",
+      "file": "QQ图片20261213004913.jpg",
+      "sha256": "7b5d957647d8109e5db81367f95776e336425c05214ff36b8f31ad4a3792b78a",
+      "chapter": 23,
+      "bookPage": 277,
+      "kind": "grammar"
+    },
+    {
+      "id": "p120",
+      "file": "QQ图片20261213004916.jpg",
+      "sha256": "af59061457bc5ed323060f9026ab8304af65b5a31eb57c9e462fa83d0ee8411c",
+      "chapter": 23,
+      "bookPage": 281,
+      "kind": "vocabulary"
+    },
+    {
+      "id": "p121",
+      "file": "QQ图片20261213004919.jpg",
+      "sha256": "36aea926cb3059ce5ebe8c0f460b3a0807a81ff7fb7d72f2db5d5c18048248c2",
+      "chapter": 24,
+      "bookPage": 283,
+      "kind": "grammar"
+    },
+    {
+      "id": "p122",
+      "file": "QQ图片20261213004927.jpg",
+      "sha256": "2027bcb31bb6b1051d2ca144920e9414ea5c3fb014ae42a6591472e1fcc59f34",
+      "chapter": 24,
+      "bookPage": 282,
+      "kind": "grammar"
+    },
+    {
+      "id": "p123",
+      "file": "QQ图片20261213004931.jpg",
+      "sha256": "ab6fd5a8983d04935968f9b9e3c10f4ab67f04e5c8990d7bdc643620bca4fbce",
+      "chapter": 24,
+      "bookPage": 284,
+      "kind": "grammar"
+    },
+    {
+      "id": "p124",
+      "file": "QQ图片20261213004935.jpg",
+      "sha256": "c33ba010e9d854c57fd13fe4bdd225489bcce1f320397796ceb821e9d42a7454",
+      "chapter": 24,
+      "bookPage": 287,
+      "kind": "grammar"
+    },
+    {
+      "id": "p125",
+      "file": "QQ图片20261213004939.jpg",
+      "sha256": "ee4f1689a71c6335da0d232239efc8377dbdf1b27bd8b39b3b5915ef7ee0052b",
+      "chapter": 24,
+      "bookPage": 291,
+      "kind": "vocabulary"
+    }
+  ],
+  "duplicates": [
+    {
+      "file": "QQ图片20261213004140.jpg",
+      "duplicateOf": "QQ图片20261213004135.jpg",
+      "sha256": "79d13366cd02c8788fdd86825398530f04c4ba47742a783c523e0b9e7beeb6be"
+    },
+    {
+      "file": "QQ图片20261213004424.jpg",
+      "duplicateOf": "QQ图片20261213004417.jpg",
+      "sha256": "72d9cf2872229892d27b5cbc62843c773028dcbe842dbb0490895b335cc9f01d"
+    }
+  ]
+}

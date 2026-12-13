@@ -1,0 +1,84 @@
+{
+  "name": "kotoba-desktop",
+  "productName": "Kotoba 日语学习",
+  "version": "0.1.0",
+  "description": "以语法和日常例句为核心的离线日语学习桌面应用",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "dev:desktop": "node scripts/dev.cjs",
+    "build": "vite build",
+    "import:shokyu1": "node scripts/import-curriculum.cjs",
+    "import:curriculum": "node scripts/import-curriculum.cjs",
+    "start": "node scripts/start.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "test:desktop": "npm run build && node tests/desktop.smoke.cjs",
+    "test:review": "npm run build && node tests/review.smoke.cjs",
+    "test:themes": "npm run build && node tests/themes.smoke.cjs",
+    "test:shokyu2": "npm run build && node tests/shokyu2.smoke.cjs",
+    "dist": "npm run build && electron-builder --win portable",
+    "prepare:mac": "node scripts/prepare-mac-speech.cjs",
+    "dist:mac": "npm run prepare:mac && npm run build && electron-builder --mac"
+  },
+  "dependencies": {
+    "lucide-vue-next": "^0.468.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "electron": "^39.2.0",
+    "electron-builder": "^26.0.12",
+    "vite": "^6.1.0"
+  },
+  "build": {
+    "appId": "com.kotoba.learning",
+    "productName": "Kotoba",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "src/data/curriculum.json",
+      "src/data/themes.json",
+      "package.json"
+    ],
+    "win": {
+      "icon": "public/kotoba-icon.ico",
+      "target": "portable",
+      "artifactName": "Kotoba-${version}-Windows.${ext}",
+      "extraResources": [
+        {
+          "from": "resources/speech",
+          "to": "speech",
+          "filter": [
+            "**/*"
+          ]
+        }
+      ]
+    },
+    "beforePack": "./scripts/before-pack.cjs",
+    "mac": {
+      "hardenedRuntime": false,
+      "artifactName": "Kotoba-${version}-macOS-${arch}.${ext}",
+      "identity": "-",
+      "icon": "public/kotoba-icon.png",
+      "extraResources": [
+        {
+          "filter": [
+            "**/*"
+          ],
+          "from": "resources/speech-macos",
+          "to": "speech"
+        }
+      ],
+      "category": "public.app-category.education",
+      "target": [
+        "dmg",
+        "zip"
+      ]
+    }
+  }
+}

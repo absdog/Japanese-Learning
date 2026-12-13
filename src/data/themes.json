@@ -1,0 +1,34 @@
+[
+  {
+    "id": "blue", "name": "海盐蓝", "description": "清透蓝白 · 明亮清晰", "dark": false,
+    "colors": {
+      "bg": "#f0f4fa", "surface": "#ffffff", "surface-subtle": "#f8fafd", "soft": "#edf3fe", "hover": "#e5eefc", "selected": "#e4edfc",
+      "text": "#21324a", "text-secondary": "#52647b", "muted": "#687c96", "primary": "#2d63c8", "primary-hover": "#2455b1", "on-primary": "#ffffff",
+      "line": "#dae3ef", "line-soft": "#eaf0f7", "line-strong": "#b8cbea", "focus": "#8eb4fa", "shadow": "#1935580d", "backdrop": "#12213a70", "warning-bg": "#fff0df", "warning-text": "#88552e"
+    }
+  },
+  {
+    "id": "mist", "name": "雾蓝灰", "description": "柔和灰蓝 · 安静专注", "dark": false,
+    "colors": {
+      "bg": "#e9eef1", "surface": "#fbfcfd", "surface-subtle": "#f3f6f8", "soft": "#edf1f5", "hover": "#e4eaf1", "selected": "#e0e8f1",
+      "text": "#273747", "text-secondary": "#536778", "muted": "#667c8d", "primary": "#476582", "primary-hover": "#35536e", "on-primary": "#ffffff",
+      "line": "#d5dfe7", "line-soft": "#e6ebef", "line-strong": "#b5c7d7", "focus": "#a0b5cc", "shadow": "#20394e0b", "backdrop": "#172b3c70", "warning-bg": "#f8eedd", "warning-text": "#81562f"
+    }
+  },
+  {
+    "id": "paper", "name": "纸页米白", "description": "暖色纸页 · 轻松阅读", "dark": false,
+    "colors": {
+      "bg": "#eeeae1", "surface": "#fffcf6", "surface-subtle": "#faf5eb", "soft": "#f1eadf", "hover": "#eae2d5", "selected": "#e9e2d5",
+      "text": "#3b3b38", "text-secondary": "#65625a", "muted": "#777369", "primary": "#536f86", "primary-hover": "#405a6f", "on-primary": "#ffffff",
+      "line": "#ded8ca", "line-soft": "#ede7dc", "line-strong": "#c4bba8", "focus": "#9daebe", "shadow": "#4b412a0c", "backdrop": "#302b2370", "warning-bg": "#f7e8d4", "warning-text": "#80522f"
+    }
+  },
+  {
+    "id": "night", "name": "午夜蓝", "description": "深蓝夜色 · 低亮度阅读", "dark": true,
+    "colors": {
+      "bg": "#101827", "surface": "#182337", "surface-subtle": "#1b2940", "soft": "#23334d", "hover": "#2b3e59", "selected": "#2b405e",
+      "text": "#e7edf6", "text-secondary": "#b8c6d9", "muted": "#98abc5", "primary": "#9bc2ff", "primary-hover": "#b7d4ff", "on-primary": "#142039",
+      "line": "#32435d", "line-soft": "#283952", "line-strong": "#4f6c92", "focus": "#96bfff", "shadow": "#00000028", "backdrop": "#030916a8", "warning-bg": "#483323", "warning-text": "#f6c595"
+    }
+  }
+]

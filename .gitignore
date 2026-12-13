@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+.tools/
+.node.exe
+test-results/
+playwright-report/
+*.log
+
+resources/speech-macos/

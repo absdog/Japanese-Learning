@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs><linearGradient id="blue" x2=".8" y2="1"><stop stop-color="#4387ef"/><stop offset="1" stop-color="#2154bd"/></linearGradient></defs>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#blue)"/>
+  <path d="M112 352 Q183 330 256 356 Q329 330 400 352 L400 389 Q329 369 256 395 Q183 369 112 389Z" fill="#cce3ff"/>
+  <path d="M256 356V395" fill="none" stroke="#75a8ee" stroke-width="5"/>
+  <text x="256" y="310" text-anchor="middle" fill="white" font-family="Yu Gothic, Hiragino Kaku Gothic ProN, sans-serif" font-weight="600" font-size="274">あ</text>
+</svg>

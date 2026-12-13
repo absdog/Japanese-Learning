@@ -1,0 +1,40 @@
+name: Build Mac packages
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-15
+            arch: arm64
+          - runner: macos-15-intel
+            arch: x64
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install offline speech build dependency
+        run: brew install open-jtalk
+      - run: npm ci
+      - run: npm run prepare:mac
+      - name: Verify offline speech and application logic
+        run: node --test tests/speech.test.cjs tests/speech-mac.test.cjs tests/window-bounds.test.cjs tests/review.test.cjs tests/store.test.cjs tests/curriculum-store.test.cjs
+      - run: npm run build
+      - name: Build DMG and ZIP
+        run: npx electron-builder --mac --${{ matrix.arch }} --publish never
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Kotoba-macOS-${{ matrix.arch }}
+          path: |
+            release/*.dmg
+            release/*.zip
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,1721 @@
+{
+  "sourceFile": "docs/初级下/初级下.pdf",
+  "sha256": "a0ddee400c2c5001c603261e01745e43758ff0555e20ef0bcfc388beb1099b86",
+  "pdfPages": 405,
+  "excludedFromBookPage": 288,
+  "pageOffset": 15,
+  "chapters": [
+    {
+      "number": 25,
+      "title": "これは明日会議で使う資料です",
+      "pdfPage": 19,
+      "startPage": 4
+    },
+    {
+      "number": 26,
+      "title": "自転車に二人で乗るのは危ないです",
+      "pdfPage": 29,
+      "startPage": 14
+    },
+    {
+      "number": 27,
+      "title": "子供の時、大きな地震がありました",
+      "pdfPage": 39,
+      "startPage": 24
+    },
+    {
+      "number": 28,
+      "title": "馬さんはわたしに地図をくれました",
+      "pdfPage": 49,
+      "startPage": 34
+    },
+    {
+      "number": 29,
+      "title": "電気を消せ",
+      "pdfPage": 65,
+      "startPage": 50
+    },
+    {
+      "number": 30,
+      "title": "もう十一時だから寝よう",
+      "pdfPage": 75,
+      "startPage": 60
+    },
+    {
+      "number": 31,
+      "title": "このボタンを押すと、電源が入ります",
+      "pdfPage": 85,
+      "startPage": 70
+    },
+    {
+      "number": 32,
+      "title": "今度の日曜日に遊園地へ行くつもりです",
+      "pdfPage": 95,
+      "startPage": 80
+    },
+    {
+      "number": 33,
+      "title": "電車が急に止まりました",
+      "pdfPage": 111,
+      "startPage": 96
+    },
+    {
+      "number": 34,
+      "title": "壁にカレンダーが掛けてあります",
+      "pdfPage": 121,
+      "startPage": 106
+    },
+    {
+      "number": 35,
+      "title": "明日雨が降ったら、マラソン大会は中止です",
+      "pdfPage": 131,
+      "startPage": 116
+    },
+    {
+      "number": 36,
+      "title": "遅くなって、すみません",
+      "pdfPage": 141,
+      "startPage": 126
+    },
+    {
+      "number": 37,
+      "title": "優勝すれば、オリンピックに出場することができます",
+      "pdfPage": 157,
+      "startPage": 142
+    },
+    {
+      "number": 38,
+      "title": "戴さんは英語が話せます",
+      "pdfPage": 167,
+      "startPage": 152
+    },
+    {
+      "number": 39,
+      "title": "眼鏡をかけて本を読みます",
+      "pdfPage": 177,
+      "startPage": 162
+    },
+    {
+      "number": 40,
+      "title": "これから友達と食事に行くところです",
+      "pdfPage": 187,
+      "startPage": 172
+    },
+    {
+      "number": 41,
+      "title": "李さんは部長にほめられました",
+      "pdfPage": 203,
+      "startPage": 188
+    },
+    {
+      "number": 42,
+      "title": "テレビをつけたまま、出かけてしまいました",
+      "pdfPage": 213,
+      "startPage": 198
+    },
+    {
+      "number": 43,
+      "title": "陳さんは、息子をアメリカに留学させます",
+      "pdfPage": 223,
+      "startPage": 208
+    },
+    {
+      "number": 44,
+      "title": "玄関のところにだれかいるようです",
+      "pdfPage": 233,
+      "startPage": 218
+    },
+    {
+      "number": 45,
+      "title": "少子化が進んで、日本の人口はだんだん減っていくでしょう",
+      "pdfPage": 249,
+      "startPage": 234
+    },
+    {
+      "number": 46,
+      "title": "これは柔らかくて、まるで本物の毛皮のようです",
+      "pdfPage": 259,
+      "startPage": 244
+    },
+    {
+      "number": 47,
+      "title": "周先生は明日日本へ行かれます",
+      "pdfPage": 269,
+      "startPage": 254
+    },
+    {
+      "number": 48,
+      "title": "お荷物は私がお持ちします",
+      "pdfPage": 279,
+      "startPage": 264
+    }
+  ],
+  "pages": [
+    {
+      "id": "s2-p019",
+      "pdfPage": 19,
+      "bookPage": 4,
+      "chapter": 25,
+      "kind": "text",
+      "file": "p019.jpg",
+      "sha256": "264bfa8d41e03ea153fb25460abdc8a353b9965056ad3c9e1be1f8998a52beb7"
+    },
+    {
+      "id": "s2-p020",
+      "pdfPage": 20,
+      "bookPage": 5,
+      "chapter": 25,
+      "kind": "grammar",
+      "file": "p020.jpg",
+      "sha256": "097bd4ec7d46a5a66b3997230364c034d3b55dd544c51e0b0a129edb157c6b97"
+    },
+    {
+      "id": "s2-p021",
+      "pdfPage": 21,
+      "bookPage": 6,
+      "chapter": 25,
+      "kind": "grammar",
+      "file": "p021.jpg",
+      "sha256": "2b9021fb056f2e6ba41a28e41588b02cf007569a9278632a77fc9cbc81385839"
+    },
+    {
+      "id": "s2-p022",
+      "pdfPage": 22,
+      "bookPage": 7,
+      "chapter": 25,
+      "kind": "usage",
+      "file": "p022.jpg",
+      "sha256": "a542f2ca79666e7b0fe3e30a0bb88a0050ced2f6d139441d8cac524d102c8500"
+    },
+    {
+      "id": "s2-p023",
+      "pdfPage": 23,
+      "bookPage": 8,
+      "chapter": 25,
+      "kind": "usage",
+      "file": "p023.jpg",
+      "sha256": "7e25f55c3f2e35ed111a2eddab0ade24df95694271e78fc179fb63481d8e0c69"
+    },
+    {
+      "id": "s2-p024",
+      "pdfPage": 24,
+      "bookPage": 9,
+      "chapter": 25,
+      "kind": "dialogue",
+      "file": "p024.jpg",
+      "sha256": "53c5b5fe2b9e6b0acbb967193ff0eab56abb396018b594abd54b390f24d2e38b"
+    },
+    {
+      "id": "s2-p028",
+      "pdfPage": 28,
+      "bookPage": 13,
+      "chapter": 25,
+      "kind": "vocabulary",
+      "file": "p028.jpg",
+      "sha256": "897fb5f58425bc1c7ff37dc266dcc1f6b6fe5df5ece4e9a44bf96939f58f0505"
+    },
+    {
+      "id": "s2-p029",
+      "pdfPage": 29,
+      "bookPage": 14,
+      "chapter": 26,
+      "kind": "text",
+      "file": "p029.jpg",
+      "sha256": "ec84c6d1205b35b54e950b094a3a1ba76527a076a46c6ee50f0eea773c91953a"
+    },
+    {
+      "id": "s2-p030",
+      "pdfPage": 30,
+      "bookPage": 15,
+      "chapter": 26,
+      "kind": "grammar",
+      "file": "p030.jpg",
+      "sha256": "baee23a9ac2f2fe4e6587e8c5db28a51bb22c17b66d625655847cf4410f0f5bd"
+    },
+    {
+      "id": "s2-p031",
+      "pdfPage": 31,
+      "bookPage": 16,
+      "chapter": 26,
+      "kind": "grammar",
+      "file": "p031.jpg",
+      "sha256": "e7ec78aae4bbd812aebae124661bb0191b27222dc7090d15c25766c41dc5e963"
+    },
+    {
+      "id": "s2-p032",
+      "pdfPage": 32,
+      "bookPage": 17,
+      "chapter": 26,
+      "kind": "usage",
+      "file": "p032.jpg",
+      "sha256": "059e3c5dcd651163a3ad1f3b70482babe5707abf4fa8472d0724f6700cdb81e7"
+    },
+    {
+      "id": "s2-p033",
+      "pdfPage": 33,
+      "bookPage": 18,
+      "chapter": 26,
+      "kind": "usage",
+      "file": "p033.jpg",
+      "sha256": "36f09fcf7dd6de12493e5c8cba4f4aca1e87362db8f31200b0f77f3391d35ab6"
+    },
+    {
+      "id": "s2-p034",
+      "pdfPage": 34,
+      "bookPage": 19,
+      "chapter": 26,
+      "kind": "dialogue",
+      "file": "p034.jpg",
+      "sha256": "379b366d9e5041ee923192f42f44bdc432c3a93f8a5f65e3172f40f7385afe86"
+    },
+    {
+      "id": "s2-p038",
+      "pdfPage": 38,
+      "bookPage": 23,
+      "chapter": 26,
+      "kind": "vocabulary",
+      "file": "p038.jpg",
+      "sha256": "4dee808fad634a01466a584c0f278c8eef54ebfe4d2fd230c36b7ccc32b84949"
+    },
+    {
+      "id": "s2-p039",
+      "pdfPage": 39,
+      "bookPage": 24,
+      "chapter": 27,
+      "kind": "text",
+      "file": "p039.jpg",
+      "sha256": "29c0462ceb4ba1306d9768f8eb8df7a7c1748b448276e1f19ab96b9f0ea920e2"
+    },
+    {
+      "id": "s2-p040",
+      "pdfPage": 40,
+      "bookPage": 25,
+      "chapter": 27,
+      "kind": "grammar",
+      "file": "p040.jpg",
+      "sha256": "89868812a12a9df3859ce61f7af0b15852c25e19ab34e3928ecfdd8f1f9acb4f"
+    },
+    {
+      "id": "s2-p041",
+      "pdfPage": 41,
+      "bookPage": 26,
+      "chapter": 27,
+      "kind": "grammar",
+      "file": "p041.jpg",
+      "sha256": "cbe019ccfb26f49fb28f567fea307a6766e4a1f5b0ee91dee0e0086db7236b1c"
+    },
+    {
+      "id": "s2-p042",
+      "pdfPage": 42,
+      "bookPage": 27,
+      "chapter": 27,
+      "kind": "usage",
+      "file": "p042.jpg",
+      "sha256": "1d11e89b49bf1b22fe7fea5635a7cc8c24e3fcba7ba98d18b40af7df8dfe3b99"
+    },
+    {
+      "id": "s2-p043",
+      "pdfPage": 43,
+      "bookPage": 28,
+      "chapter": 27,
+      "kind": "usage",
+      "file": "p043.jpg",
+      "sha256": "6b290c1521c563b3cc27187704f6f6e0eceb216c0330ff008b87744ffe218c33"
+    },
+    {
+      "id": "s2-p044",
+      "pdfPage": 44,
+      "bookPage": 29,
+      "chapter": 27,
+      "kind": "dialogue",
+      "file": "p044.jpg",
+      "sha256": "41cec526e06e4a65a875770d575c62fe64958ffd45e28de34ac86b2faa79fc60"
+    },
+    {
+      "id": "s2-p048",
+      "pdfPage": 48,
+      "bookPage": 33,
+      "chapter": 27,
+      "kind": "vocabulary",
+      "file": "p048.jpg",
+      "sha256": "151966f7168fd2d721235281d37ca6525d6bd3c331da357fa6d37a19f7aadedd"
+    },
+    {
+      "id": "s2-p049",
+      "pdfPage": 49,
+      "bookPage": 34,
+      "chapter": 28,
+      "kind": "text",
+      "file": "p049.jpg",
+      "sha256": "21f64789977bc8327e107c05e68ec143b7f1c5129998dc330977ba7b2f447475"
+    },
+    {
+      "id": "s2-p050",
+      "pdfPage": 50,
+      "bookPage": 35,
+      "chapter": 28,
+      "kind": "grammar",
+      "file": "p050.jpg",
+      "sha256": "a7bca9490fcee43284940f5c824ba7a0a4590250326f75b9653e1cb9e5bdc17b"
+    },
+    {
+      "id": "s2-p051",
+      "pdfPage": 51,
+      "bookPage": 36,
+      "chapter": 28,
+      "kind": "grammar",
+      "file": "p051.jpg",
+      "sha256": "42636ffa3c26f7b4aeb7b48b10bea3b19c4854b324375bfc0a56d6085633b61f"
+    },
+    {
+      "id": "s2-p052",
+      "pdfPage": 52,
+      "bookPage": 37,
+      "chapter": 28,
+      "kind": "usage",
+      "file": "p052.jpg",
+      "sha256": "ec88612e37ebf6cbcf913061a2b65e2c910aa3c79c39731f6cee1fd681701be6"
+    },
+    {
+      "id": "s2-p053",
+      "pdfPage": 53,
+      "bookPage": 38,
+      "chapter": 28,
+      "kind": "usage",
+      "file": "p053.jpg",
+      "sha256": "5bc6fd4fb13686c82d085d282d613e9aeee9a34c04c6069833b6ce1e7d172235"
+    },
+    {
+      "id": "s2-p054",
+      "pdfPage": 54,
+      "bookPage": 39,
+      "chapter": 28,
+      "kind": "dialogue",
+      "file": "p054.jpg",
+      "sha256": "b3f65322c9f269fd159bd15c19f5d2032f87276c47937c89fe1cb7c43854ab64"
+    },
+    {
+      "id": "s2-p058",
+      "pdfPage": 58,
+      "bookPage": 43,
+      "chapter": 28,
+      "kind": "vocabulary",
+      "file": "p058.jpg",
+      "sha256": "3fafa49172f33d6e53df1859f63073b81f3cfa717998a014f92f7b078559ff6d"
+    },
+    {
+      "id": "s2-p061",
+      "pdfPage": 61,
+      "bookPage": 46,
+      "chapter": 28,
+      "kind": "supplement",
+      "file": "p061.jpg",
+      "sha256": "6b1e40dc25e71a88c84badce77991363f4d543829a84498791925cec0439d594"
+    },
+    {
+      "id": "s2-p065",
+      "pdfPage": 65,
+      "bookPage": 50,
+      "chapter": 29,
+      "kind": "text",
+      "file": "p065.jpg",
+      "sha256": "fc67d2862d3ed60b92bf444785ef4e8183c360e37954dabd93f9337e701ea713"
+    },
+    {
+      "id": "s2-p066",
+      "pdfPage": 66,
+      "bookPage": 51,
+      "chapter": 29,
+      "kind": "grammar",
+      "file": "p066.jpg",
+      "sha256": "444498c607eecb214d2422e940b4034bd1644008d291a89aa10d0c8fdafed914"
+    },
+    {
+      "id": "s2-p067",
+      "pdfPage": 67,
+      "bookPage": 52,
+      "chapter": 29,
+      "kind": "grammar",
+      "file": "p067.jpg",
+      "sha256": "a3e7ce4d5e1ac0d8ff1034d50b12212742af5bc83838f8d64d17fd39c625227a"
+    },
+    {
+      "id": "s2-p068",
+      "pdfPage": 68,
+      "bookPage": 53,
+      "chapter": 29,
+      "kind": "usage",
+      "file": "p068.jpg",
+      "sha256": "fd8fa9f8d50b4f1ffe72461df8eec209f93e9a00e94cd117afa8d5b951267dec"
+    },
+    {
+      "id": "s2-p069",
+      "pdfPage": 69,
+      "bookPage": 54,
+      "chapter": 29,
+      "kind": "usage",
+      "file": "p069.jpg",
+      "sha256": "156060adaba6e569a03f61c185be6149841cd0da4c60ce46f8ba96c798f42319"
+    },
+    {
+      "id": "s2-p070",
+      "pdfPage": 70,
+      "bookPage": 55,
+      "chapter": 29,
+      "kind": "dialogue",
+      "file": "p070.jpg",
+      "sha256": "49815b63d0809d3599801610f446974aa7b6a8fae17ee6f24fc5f5f23cdd9315"
+    },
+    {
+      "id": "s2-p074",
+      "pdfPage": 74,
+      "bookPage": 59,
+      "chapter": 29,
+      "kind": "vocabulary",
+      "file": "p074.jpg",
+      "sha256": "33f10ff6699b6eeda5794e2ed5d55299fa46360262d06b7dbf8e4dfc5b4b54c4"
+    },
+    {
+      "id": "s2-p075",
+      "pdfPage": 75,
+      "bookPage": 60,
+      "chapter": 30,
+      "kind": "text",
+      "file": "p075.jpg",
+      "sha256": "faa5f3e0172d91029caedc9bb04aff9a3a76e8a41ac3a423b3fac20e1c9fec20"
+    },
+    {
+      "id": "s2-p076",
+      "pdfPage": 76,
+      "bookPage": 61,
+      "chapter": 30,
+      "kind": "grammar",
+      "file": "p076.jpg",
+      "sha256": "5b1ae838a71e691e71f691c6586bfdc7c15c6b5c9bcdb627d8fd5287c5a66ede"
+    },
+    {
+      "id": "s2-p077",
+      "pdfPage": 77,
+      "bookPage": 62,
+      "chapter": 30,
+      "kind": "grammar",
+      "file": "p077.jpg",
+      "sha256": "dbe77c1e74f8978a2720117d13f8306c1b02291c256c57281091cefd6205766e"
+    },
+    {
+      "id": "s2-p078",
+      "pdfPage": 78,
+      "bookPage": 63,
+      "chapter": 30,
+      "kind": "usage",
+      "file": "p078.jpg",
+      "sha256": "de28288ab8060a3d4cc73132130d798e3b7a87e4bbad0fff2f1c9675af2c8a3f"
+    },
+    {
+      "id": "s2-p079",
+      "pdfPage": 79,
+      "bookPage": 64,
+      "chapter": 30,
+      "kind": "usage",
+      "file": "p079.jpg",
+      "sha256": "6e5e19479d69170e6963aecbca3eca80b9680d2ca1037a813fddf9f7c32fa16c"
+    },
+    {
+      "id": "s2-p080",
+      "pdfPage": 80,
+      "bookPage": 65,
+      "chapter": 30,
+      "kind": "dialogue",
+      "file": "p080.jpg",
+      "sha256": "70e9f102798b701204449c7044921046edb10bc81d4f68f60921805fb83ba372"
+    },
+    {
+      "id": "s2-p084",
+      "pdfPage": 84,
+      "bookPage": 69,
+      "chapter": 30,
+      "kind": "vocabulary",
+      "file": "p084.jpg",
+      "sha256": "d98ece8bdc59d2d972965bcdd0880ec68ff9e7e69a552423d7f65d0661c125a2"
+    },
+    {
+      "id": "s2-p085",
+      "pdfPage": 85,
+      "bookPage": 70,
+      "chapter": 31,
+      "kind": "text",
+      "file": "p085.jpg",
+      "sha256": "f1b96022ba287b1638ae7a223da62c56617b117110e777ac9ff71c980839c1c9"
+    },
+    {
+      "id": "s2-p086",
+      "pdfPage": 86,
+      "bookPage": 71,
+      "chapter": 31,
+      "kind": "grammar",
+      "file": "p086.jpg",
+      "sha256": "a15b3dd5bd81046129719f8bfdf85c4b85d75fdc982afe50de4b42ce762a0d7b"
+    },
+    {
+      "id": "s2-p087",
+      "pdfPage": 87,
+      "bookPage": 72,
+      "chapter": 31,
+      "kind": "grammar",
+      "file": "p087.jpg",
+      "sha256": "db56f776119a85a9385b22bdf7a9728188c06f4e02707a00ab154ae710c5419a"
+    },
+    {
+      "id": "s2-p088",
+      "pdfPage": 88,
+      "bookPage": 73,
+      "chapter": 31,
+      "kind": "usage",
+      "file": "p088.jpg",
+      "sha256": "8faf102b65b3bd1edc0c2de80c32990b3fd46c737272fb88e011eabeeaa0fe8c"
+    },
+    {
+      "id": "s2-p089",
+      "pdfPage": 89,
+      "bookPage": 74,
+      "chapter": 31,
+      "kind": "usage",
+      "file": "p089.jpg",
+      "sha256": "fe594f8c9c8e25157f474314ac71fa24ca5f42d129551df0956570cabb090120"
+    },
+    {
+      "id": "s2-p090",
+      "pdfPage": 90,
+      "bookPage": 75,
+      "chapter": 31,
+      "kind": "dialogue",
+      "file": "p090.jpg",
+      "sha256": "983c0dedef1aedc812a70c67f2cf53f273219e932de7d4345359667b5b9c1d32"
+    },
+    {
+      "id": "s2-p094",
+      "pdfPage": 94,
+      "bookPage": 79,
+      "chapter": 31,
+      "kind": "vocabulary",
+      "file": "p094.jpg",
+      "sha256": "8a33da7cdd6ee60d21a0524bf2e03e03cb86f5da79accee38c3994ecd9d38769"
+    },
+    {
+      "id": "s2-p095",
+      "pdfPage": 95,
+      "bookPage": 80,
+      "chapter": 32,
+      "kind": "text",
+      "file": "p095.jpg",
+      "sha256": "8c2477dd7d18bbe4e7a6005560319031119eaa0f533005a2c0d9ec573d7c062c"
+    },
+    {
+      "id": "s2-p096",
+      "pdfPage": 96,
+      "bookPage": 81,
+      "chapter": 32,
+      "kind": "grammar",
+      "file": "p096.jpg",
+      "sha256": "468bcf0c9da9cdd7d8e48987833961b00ce8275eff3ba0a36d1b7a8fee714a4c"
+    },
+    {
+      "id": "s2-p097",
+      "pdfPage": 97,
+      "bookPage": 82,
+      "chapter": 32,
+      "kind": "grammar",
+      "file": "p097.jpg",
+      "sha256": "cd4363b9b345a288a4f8f2e642d54a0cf9bf928e4f27dda319a15680e6eb240b"
+    },
+    {
+      "id": "s2-p098",
+      "pdfPage": 98,
+      "bookPage": 83,
+      "chapter": 32,
+      "kind": "usage",
+      "file": "p098.jpg",
+      "sha256": "37ad8d0ce97bb0d7df4df5de4d04c0ebe7cd86ec6b640408bdd6f0d66b944420"
+    },
+    {
+      "id": "s2-p099",
+      "pdfPage": 99,
+      "bookPage": 84,
+      "chapter": 32,
+      "kind": "usage",
+      "file": "p099.jpg",
+      "sha256": "a832a031c23ba5ac9f5ad1a18507e6bdbb7171a07e0c6885d56d3eecb42022d7"
+    },
+    {
+      "id": "s2-p100",
+      "pdfPage": 100,
+      "bookPage": 85,
+      "chapter": 32,
+      "kind": "dialogue",
+      "file": "p100.jpg",
+      "sha256": "ff59d840c70d3682ad8a2cc8c89f102bebfdce70325da006bf90fb982d4c53c4"
+    },
+    {
+      "id": "s2-p104",
+      "pdfPage": 104,
+      "bookPage": 89,
+      "chapter": 32,
+      "kind": "vocabulary",
+      "file": "p104.jpg",
+      "sha256": "f9839a1bccbd60a664b325ed21e4402e42b5867f4fa1e7ae3aedd8bcdb48c893"
+    },
+    {
+      "id": "s2-p107",
+      "pdfPage": 107,
+      "bookPage": 92,
+      "chapter": 32,
+      "kind": "supplement",
+      "file": "p107.jpg",
+      "sha256": "f356e9ba2809b465a0c828cb9efa666039dd10c64871151736666c4006bbbb6a"
+    },
+    {
+      "id": "s2-p111",
+      "pdfPage": 111,
+      "bookPage": 96,
+      "chapter": 33,
+      "kind": "text",
+      "file": "p111.jpg",
+      "sha256": "6baf2edfcfce6a486e9eb4905e564fa1db4f82198d2a02cb4496f2cf6eca5c8f"
+    },
+    {
+      "id": "s2-p112",
+      "pdfPage": 112,
+      "bookPage": 97,
+      "chapter": 33,
+      "kind": "grammar",
+      "file": "p112.jpg",
+      "sha256": "81f0a870bfdc2e610f284c39f2bd51a16d778ad7a0b3717dc206a60b0a64dcaa"
+    },
+    {
+      "id": "s2-p113",
+      "pdfPage": 113,
+      "bookPage": 98,
+      "chapter": 33,
+      "kind": "grammar",
+      "file": "p113.jpg",
+      "sha256": "fcfcbf5016bf213ef602249223bb016f38b0119865158bfec4c07e8d6074a3d1"
+    },
+    {
+      "id": "s2-p114",
+      "pdfPage": 114,
+      "bookPage": 99,
+      "chapter": 33,
+      "kind": "usage",
+      "file": "p114.jpg",
+      "sha256": "90c58d4d12fb3cddcc75f24b71cdce8a41d0bfa6f0efca230fdf4795c380f710"
+    },
+    {
+      "id": "s2-p115",
+      "pdfPage": 115,
+      "bookPage": 100,
+      "chapter": 33,
+      "kind": "usage",
+      "file": "p115.jpg",
+      "sha256": "870fba5aa8400ed6787a548d61104026600208b36e1f9075720e75b1d143f850"
+    },
+    {
+      "id": "s2-p116",
+      "pdfPage": 116,
+      "bookPage": 101,
+      "chapter": 33,
+      "kind": "dialogue",
+      "file": "p116.jpg",
+      "sha256": "811aef50594e8e989e6f4fb2ad528b9f9e22d74a6f4d6e83d422c97ae8c79555"
+    },
+    {
+      "id": "s2-p120",
+      "pdfPage": 120,
+      "bookPage": 105,
+      "chapter": 33,
+      "kind": "vocabulary",
+      "file": "p120.jpg",
+      "sha256": "2c3d030959d25815d667d99a31c43cdc9948f09468437374dfeb802a69eee5d4"
+    },
+    {
+      "id": "s2-p121",
+      "pdfPage": 121,
+      "bookPage": 106,
+      "chapter": 34,
+      "kind": "text",
+      "file": "p121.jpg",
+      "sha256": "87848418b5e0bf6d93710a449c3eabd34a7257878a873489bb7cd58aafd8bd78"
+    },
+    {
+      "id": "s2-p122",
+      "pdfPage": 122,
+      "bookPage": 107,
+      "chapter": 34,
+      "kind": "grammar",
+      "file": "p122.jpg",
+      "sha256": "204ae81146d41afc70f05c77dd27abfbb4e37ef36eb47276623e8f4986f4f42f"
+    },
+    {
+      "id": "s2-p123",
+      "pdfPage": 123,
+      "bookPage": 108,
+      "chapter": 34,
+      "kind": "grammar",
+      "file": "p123.jpg",
+      "sha256": "3aec81132e293f6150f7f6260adebb8adabc756144aa26d7705783f68d1e3d3d"
+    },
+    {
+      "id": "s2-p124",
+      "pdfPage": 124,
+      "bookPage": 109,
+      "chapter": 34,
+      "kind": "usage",
+      "file": "p124.jpg",
+      "sha256": "6287a2afd1a78719158ae24184f344f3a16085f812e9e02a652a3efd6d79400f"
+    },
+    {
+      "id": "s2-p125",
+      "pdfPage": 125,
+      "bookPage": 110,
+      "chapter": 34,
+      "kind": "usage",
+      "file": "p125.jpg",
+      "sha256": "422f9a300c61edb36dd593623946bd4c3215844bab999aa7ebf44091729ac183"
+    },
+    {
+      "id": "s2-p126",
+      "pdfPage": 126,
+      "bookPage": 111,
+      "chapter": 34,
+      "kind": "dialogue",
+      "file": "p126.jpg",
+      "sha256": "24c39598df35cad6cbdcbd62e836413378b73b45b6df3b64bc6cc2f730382c02"
+    },
+    {
+      "id": "s2-p130",
+      "pdfPage": 130,
+      "bookPage": 115,
+      "chapter": 34,
+      "kind": "vocabulary",
+      "file": "p130.jpg",
+      "sha256": "fadb6d8e117f74d477121c1ee3de7e5a7c3f680a58b739bd6f4f78babee4582f"
+    },
+    {
+      "id": "s2-p131",
+      "pdfPage": 131,
+      "bookPage": 116,
+      "chapter": 35,
+      "kind": "text",
+      "file": "p131.jpg",
+      "sha256": "66f516f4b0ea1f84567dac1ee201d98f7d304a906f7ede391df5b3d9c3e66e88"
+    },
+    {
+      "id": "s2-p132",
+      "pdfPage": 132,
+      "bookPage": 117,
+      "chapter": 35,
+      "kind": "grammar",
+      "file": "p132.jpg",
+      "sha256": "96c7c676bc8ca80fc2870df1c451c79ed9ee05fd1f7c418975a1e6fe0b574002"
+    },
+    {
+      "id": "s2-p133",
+      "pdfPage": 133,
+      "bookPage": 118,
+      "chapter": 35,
+      "kind": "grammar",
+      "file": "p133.jpg",
+      "sha256": "d66ea0fdac7747bbe36fada88ef4348e6b610a8b3a2504ae0cd9f0847ce349e0"
+    },
+    {
+      "id": "s2-p134",
+      "pdfPage": 134,
+      "bookPage": 119,
+      "chapter": 35,
+      "kind": "usage",
+      "file": "p134.jpg",
+      "sha256": "41bc47d8bd2d5fd2d9f340861c208877b20d9d32bc9238de22f15e37fdbc0aba"
+    },
+    {
+      "id": "s2-p135",
+      "pdfPage": 135,
+      "bookPage": 120,
+      "chapter": 35,
+      "kind": "usage",
+      "file": "p135.jpg",
+      "sha256": "f800988c2e801fc9a6b7223b1017cf1175c3dee222abce120dab949c682fb6b8"
+    },
+    {
+      "id": "s2-p136",
+      "pdfPage": 136,
+      "bookPage": 121,
+      "chapter": 35,
+      "kind": "dialogue",
+      "file": "p136.jpg",
+      "sha256": "c80a8a7ace73c05aa94b083dd4fd92c040c809d1dabf07358b24caa6352b0e6d"
+    },
+    {
+      "id": "s2-p140",
+      "pdfPage": 140,
+      "bookPage": 125,
+      "chapter": 35,
+      "kind": "vocabulary",
+      "file": "p140.jpg",
+      "sha256": "f5c38758b4364b4d76c7309d8af5df4722400a1bda6901583a91c4e17dd08300"
+    },
+    {
+      "id": "s2-p141",
+      "pdfPage": 141,
+      "bookPage": 126,
+      "chapter": 36,
+      "kind": "text",
+      "file": "p141.jpg",
+      "sha256": "b3cf0d9075bca7de90eaf235e9fbce22c4c68dfdd5bb9cef82f3e6b045dc6e2c"
+    },
+    {
+      "id": "s2-p142",
+      "pdfPage": 142,
+      "bookPage": 127,
+      "chapter": 36,
+      "kind": "grammar",
+      "file": "p142.jpg",
+      "sha256": "f2e71a2adadba3b28abe0762b986a59e00ff5f60619221defce146c6efbcefcf"
+    },
+    {
+      "id": "s2-p143",
+      "pdfPage": 143,
+      "bookPage": 128,
+      "chapter": 36,
+      "kind": "grammar",
+      "file": "p143.jpg",
+      "sha256": "ccf234337ae48324baddc62d4181b72d45b5963a363afaf092276965771a49f2"
+    },
+    {
+      "id": "s2-p144",
+      "pdfPage": 144,
+      "bookPage": 129,
+      "chapter": 36,
+      "kind": "usage",
+      "file": "p144.jpg",
+      "sha256": "37411d165eb658085fa37d80e82fada65346c93ca0363d23a8329aabeaf8933c"
+    },
+    {
+      "id": "s2-p145",
+      "pdfPage": 145,
+      "bookPage": 130,
+      "chapter": 36,
+      "kind": "usage",
+      "file": "p145.jpg",
+      "sha256": "095add9debd01a3b4a8c2af9e297e97588e4e00eaf785e741f4a6a6bb55e4732"
+    },
+    {
+      "id": "s2-p146",
+      "pdfPage": 146,
+      "bookPage": 131,
+      "chapter": 36,
+      "kind": "dialogue",
+      "file": "p146.jpg",
+      "sha256": "e4b3d1035dca094f3769df6a45de9af752404bd4526f48bf9c92e097f5d47d4d"
+    },
+    {
+      "id": "s2-p150",
+      "pdfPage": 150,
+      "bookPage": 135,
+      "chapter": 36,
+      "kind": "vocabulary",
+      "file": "p150.jpg",
+      "sha256": "e10e981140b526fba75166885bdedb09697e7625f2d2f12bab6ad67c4a915b1b"
+    },
+    {
+      "id": "s2-p153",
+      "pdfPage": 153,
+      "bookPage": 138,
+      "chapter": 36,
+      "kind": "supplement",
+      "file": "p153.jpg",
+      "sha256": "1e31d59d28d28b49cf337a4229feee1aefe49dd3870daa6773d8d9ff6823761c"
+    },
+    {
+      "id": "s2-p157",
+      "pdfPage": 157,
+      "bookPage": 142,
+      "chapter": 37,
+      "kind": "text",
+      "file": "p157.jpg",
+      "sha256": "fb0ccfd3464ddb58d48ddda007a62fc13b7ce55d84c5149d16bf3575d0d1b560"
+    },
+    {
+      "id": "s2-p158",
+      "pdfPage": 158,
+      "bookPage": 143,
+      "chapter": 37,
+      "kind": "grammar",
+      "file": "p158.jpg",
+      "sha256": "68b309905886dd5c3c9d1872333dc32c36d714d97c77c706b474e42f0fac00f9"
+    },
+    {
+      "id": "s2-p159",
+      "pdfPage": 159,
+      "bookPage": 144,
+      "chapter": 37,
+      "kind": "grammar",
+      "file": "p159.jpg",
+      "sha256": "3424ab5180aaf1c8e854436a3f44340f3c60a204677b81c24484827eac90f76e"
+    },
+    {
+      "id": "s2-p160",
+      "pdfPage": 160,
+      "bookPage": 145,
+      "chapter": 37,
+      "kind": "usage",
+      "file": "p160.jpg",
+      "sha256": "206729c5f760621bffca12e9c3ba9548ef8ceec9ecf473526294bad85c75c923"
+    },
+    {
+      "id": "s2-p161",
+      "pdfPage": 161,
+      "bookPage": 146,
+      "chapter": 37,
+      "kind": "usage",
+      "file": "p161.jpg",
+      "sha256": "0609e0bdf35907d5ceb5eae565a30fa1b46aca47bedf2e3dbeee76916c580ff7"
+    },
+    {
+      "id": "s2-p162",
+      "pdfPage": 162,
+      "bookPage": 147,
+      "chapter": 37,
+      "kind": "dialogue",
+      "file": "p162.jpg",
+      "sha256": "5df9466bb86369a67b9d2a4436724027854e7aa5c0fc61400363413c42dafd4a"
+    },
+    {
+      "id": "s2-p166",
+      "pdfPage": 166,
+      "bookPage": 151,
+      "chapter": 37,
+      "kind": "vocabulary",
+      "file": "p166.jpg",
+      "sha256": "6c0d10017e8c2c7230bf55a9d038b3feac7c09780cdc72ee1ce8c0b0573476d6"
+    },
+    {
+      "id": "s2-p167",
+      "pdfPage": 167,
+      "bookPage": 152,
+      "chapter": 38,
+      "kind": "text",
+      "file": "p167.jpg",
+      "sha256": "270f4847357fe289b1cc691bef19b895caf66f1a8933a73d241ea6d7e12467a1"
+    },
+    {
+      "id": "s2-p168",
+      "pdfPage": 168,
+      "bookPage": 153,
+      "chapter": 38,
+      "kind": "grammar",
+      "file": "p168.jpg",
+      "sha256": "2cb795574cea44c7effdf6fe5f4db3570cd309ffd8a180c25c14fec95bace5c0"
+    },
+    {
+      "id": "s2-p169",
+      "pdfPage": 169,
+      "bookPage": 154,
+      "chapter": 38,
+      "kind": "grammar",
+      "file": "p169.jpg",
+      "sha256": "d21e2fda8c450ca884835d6ec81d2bc9c7db20138ac5805445335f8b0e2c9d8a"
+    },
+    {
+      "id": "s2-p170",
+      "pdfPage": 170,
+      "bookPage": 155,
+      "chapter": 38,
+      "kind": "usage",
+      "file": "p170.jpg",
+      "sha256": "a5d878c88b351f7c3251e25ad79093c72ca6c79ee40631a1d98ba98cf45849a4"
+    },
+    {
+      "id": "s2-p171",
+      "pdfPage": 171,
+      "bookPage": 156,
+      "chapter": 38,
+      "kind": "usage",
+      "file": "p171.jpg",
+      "sha256": "19b034b523397674e6c0d2bda2b8a37839994f5bd21ad58441c5ab53f89a84a9"
+    },
+    {
+      "id": "s2-p172",
+      "pdfPage": 172,
+      "bookPage": 157,
+      "chapter": 38,
+      "kind": "dialogue",
+      "file": "p172.jpg",
+      "sha256": "67b13e7cf9ca4a51b49a0979e8d4d12097c718f6f91086222a6f8ab83ea74312"
+    },
+    {
+      "id": "s2-p176",
+      "pdfPage": 176,
+      "bookPage": 161,
+      "chapter": 38,
+      "kind": "vocabulary",
+      "file": "p176.jpg",
+      "sha256": "315a15f65a92cf7421060d6b10a2208aae8ed1de14c1cc0bb725a4a55f215408"
+    },
+    {
+      "id": "s2-p177",
+      "pdfPage": 177,
+      "bookPage": 162,
+      "chapter": 39,
+      "kind": "text",
+      "file": "p177.jpg",
+      "sha256": "26a0b37c47b087e12f913da5ec76febf3ba12f8c52bb76ba4e961027b82a241f"
+    },
+    {
+      "id": "s2-p178",
+      "pdfPage": 178,
+      "bookPage": 163,
+      "chapter": 39,
+      "kind": "grammar",
+      "file": "p178.jpg",
+      "sha256": "42157e48a2069cb3f9985d47657beae9e0ecb0b3ddc27c31b1aea8969b83f1c0"
+    },
+    {
+      "id": "s2-p179",
+      "pdfPage": 179,
+      "bookPage": 164,
+      "chapter": 39,
+      "kind": "grammar",
+      "file": "p179.jpg",
+      "sha256": "8b300864a38e4a193c8210e45e898ab67c9366b8285410452879e264fc4cd812"
+    },
+    {
+      "id": "s2-p180",
+      "pdfPage": 180,
+      "bookPage": 165,
+      "chapter": 39,
+      "kind": "usage",
+      "file": "p180.jpg",
+      "sha256": "98162809feebedbfd6d37753b0505a78ef3236bcebd4b478028076a6a5b5687c"
+    },
+    {
+      "id": "s2-p181",
+      "pdfPage": 181,
+      "bookPage": 166,
+      "chapter": 39,
+      "kind": "usage",
+      "file": "p181.jpg",
+      "sha256": "e03f505b6b2c7d8fe40616c4358ccda9513fb0d9bf706d2bf165dac34f43c164"
+    },
+    {
+      "id": "s2-p182",
+      "pdfPage": 182,
+      "bookPage": 167,
+      "chapter": 39,
+      "kind": "dialogue",
+      "file": "p182.jpg",
+      "sha256": "fae76fbeb9197d88a47c0f88b23d3db2b0c9b69ff98fe9066c3dbfb8a7b16aec"
+    },
+    {
+      "id": "s2-p186",
+      "pdfPage": 186,
+      "bookPage": 171,
+      "chapter": 39,
+      "kind": "vocabulary",
+      "file": "p186.jpg",
+      "sha256": "147617ace5ef6f52c428a0d2f9a0a8c1aa33aca772feaad23e4b3cc3a6e166b9"
+    },
+    {
+      "id": "s2-p187",
+      "pdfPage": 187,
+      "bookPage": 172,
+      "chapter": 40,
+      "kind": "text",
+      "file": "p187.jpg",
+      "sha256": "19062e3077217b2827b6a145c1f671217e371aa3123763891d3f50205ba1ad04"
+    },
+    {
+      "id": "s2-p188",
+      "pdfPage": 188,
+      "bookPage": 173,
+      "chapter": 40,
+      "kind": "grammar",
+      "file": "p188.jpg",
+      "sha256": "5b0695d3cc7ace39ce50b9add479898d53897b35b2d6dbfb631bc2a7719553ee"
+    },
+    {
+      "id": "s2-p189",
+      "pdfPage": 189,
+      "bookPage": 174,
+      "chapter": 40,
+      "kind": "grammar",
+      "file": "p189.jpg",
+      "sha256": "f935491ddca631dcf228af91a052bf39c556f414c5072d3df99d4f6e9cf5a3a7"
+    },
+    {
+      "id": "s2-p190",
+      "pdfPage": 190,
+      "bookPage": 175,
+      "chapter": 40,
+      "kind": "usage",
+      "file": "p190.jpg",
+      "sha256": "b766c2fa6a90bfdef90568bee54764328df364838a246fe7718da4eeba6b284b"
+    },
+    {
+      "id": "s2-p191",
+      "pdfPage": 191,
+      "bookPage": 176,
+      "chapter": 40,
+      "kind": "usage",
+      "file": "p191.jpg",
+      "sha256": "393a111c193f7d6dfcf3e5e181fd6ccc0f2c7de0bbacc06f67c3285182fa45dd"
+    },
+    {
+      "id": "s2-p192",
+      "pdfPage": 192,
+      "bookPage": 177,
+      "chapter": 40,
+      "kind": "dialogue",
+      "file": "p192.jpg",
+      "sha256": "7d461a91c537550f7abe79897235dd57b96b5f9624aa7e3115ee033633a827fb"
+    },
+    {
+      "id": "s2-p196",
+      "pdfPage": 196,
+      "bookPage": 181,
+      "chapter": 40,
+      "kind": "vocabulary",
+      "file": "p196.jpg",
+      "sha256": "a7a1cfafd9636b96ceb55f924edda8185c8bc4a3825dfc288a9f45ecb3dae020"
+    },
+    {
+      "id": "s2-p199",
+      "pdfPage": 199,
+      "bookPage": 184,
+      "chapter": 40,
+      "kind": "supplement",
+      "file": "p199.jpg",
+      "sha256": "d93daee0e226eeb1f004839a87555dead6b9eaed4cbbfd7c8d81e416eea74a64"
+    },
+    {
+      "id": "s2-p203",
+      "pdfPage": 203,
+      "bookPage": 188,
+      "chapter": 41,
+      "kind": "text",
+      "file": "p203.jpg",
+      "sha256": "c0fb4fd92daf57013e02e255587655b3c5d3fa85bc0956e8886f40f1cfb86063"
+    },
+    {
+      "id": "s2-p204",
+      "pdfPage": 204,
+      "bookPage": 189,
+      "chapter": 41,
+      "kind": "grammar",
+      "file": "p204.jpg",
+      "sha256": "1ceb9bc1dfc3668d1ecb24adbe5a6ae378c0bd432b26ba8b3b1384b567827202"
+    },
+    {
+      "id": "s2-p205",
+      "pdfPage": 205,
+      "bookPage": 190,
+      "chapter": 41,
+      "kind": "grammar",
+      "file": "p205.jpg",
+      "sha256": "7255e3d9d81e6221a100f36e4ffde5d30496fcd8e1a1776e45872fd4a52bd2b5"
+    },
+    {
+      "id": "s2-p206",
+      "pdfPage": 206,
+      "bookPage": 191,
+      "chapter": 41,
+      "kind": "usage",
+      "file": "p206.jpg",
+      "sha256": "18c40bdc7d55674e6f8689b4438fde43272380bb0e2374463f7e943d7db6634d"
+    },
+    {
+      "id": "s2-p207",
+      "pdfPage": 207,
+      "bookPage": 192,
+      "chapter": 41,
+      "kind": "usage",
+      "file": "p207.jpg",
+      "sha256": "3917323568c0b1032d14718330b91961a83153dd1003f647c2aacb9194ae7d42"
+    },
+    {
+      "id": "s2-p208",
+      "pdfPage": 208,
+      "bookPage": 193,
+      "chapter": 41,
+      "kind": "dialogue",
+      "file": "p208.jpg",
+      "sha256": "7b9000ab62becc27324d621e45edef22bc00b1e44e61891c41fb6744e2a99969"
+    },
+    {
+      "id": "s2-p212",
+      "pdfPage": 212,
+      "bookPage": 197,
+      "chapter": 41,
+      "kind": "vocabulary",
+      "file": "p212.jpg",
+      "sha256": "fea0f7adac83aacec94e2f1960054d341ae36ee0ffd802dfe74aafe271fecf94"
+    },
+    {
+      "id": "s2-p213",
+      "pdfPage": 213,
+      "bookPage": 198,
+      "chapter": 42,
+      "kind": "text",
+      "file": "p213.jpg",
+      "sha256": "040b47515a67b505d3e9d71ddb349d9a6542cf8c69d6d9c4d7a2593e3c3c60dd"
+    },
+    {
+      "id": "s2-p214",
+      "pdfPage": 214,
+      "bookPage": 199,
+      "chapter": 42,
+      "kind": "grammar",
+      "file": "p214.jpg",
+      "sha256": "b9ec413e54c30eaebaf925fcc54d7c469eb3a68abe186e054fe9a62634a2592b"
+    },
+    {
+      "id": "s2-p215",
+      "pdfPage": 215,
+      "bookPage": 200,
+      "chapter": 42,
+      "kind": "grammar",
+      "file": "p215.jpg",
+      "sha256": "be36ba3495468766361e84497638dd54449b0eba08ca992d790fc7e2a67de725"
+    },
+    {
+      "id": "s2-p216",
+      "pdfPage": 216,
+      "bookPage": 201,
+      "chapter": 42,
+      "kind": "usage",
+      "file": "p216.jpg",
+      "sha256": "f587fb2052e73e2e30f6a90a60cfb82c86b3977d53d12abe996631c5ce6d8b29"
+    },
+    {
+      "id": "s2-p217",
+      "pdfPage": 217,
+      "bookPage": 202,
+      "chapter": 42,
+      "kind": "usage",
+      "file": "p217.jpg",
+      "sha256": "ebbd1ce493f0ae0c16232ff31a8b13e6147318de5e437259a1dd1b4bf96a2219"
+    },
+    {
+      "id": "s2-p218",
+      "pdfPage": 218,
+      "bookPage": 203,
+      "chapter": 42,
+      "kind": "dialogue",
+      "file": "p218.jpg",
+      "sha256": "cbbbe92e7b4a26651d31d7df684ac4b9e9a8f21cfd0b9f9d569bba2a447e5a3e"
+    },
+    {
+      "id": "s2-p222",
+      "pdfPage": 222,
+      "bookPage": 207,
+      "chapter": 42,
+      "kind": "vocabulary",
+      "file": "p222.jpg",
+      "sha256": "d4ff956e50d40627270807591836821d872a68cc0a820140b072c7038232ebe0"
+    },
+    {
+      "id": "s2-p223",
+      "pdfPage": 223,
+      "bookPage": 208,
+      "chapter": 43,
+      "kind": "text",
+      "file": "p223.jpg",
+      "sha256": "e942f6d77c2a1dbc4e990c0516b46878dbcee906a8a9581f3fea984567a21cf8"
+    },
+    {
+      "id": "s2-p224",
+      "pdfPage": 224,
+      "bookPage": 209,
+      "chapter": 43,
+      "kind": "grammar",
+      "file": "p224.jpg",
+      "sha256": "9842cd148b6a16d0ac097252b70eb773eea5d3dd93a7e79f0ef8ca19cade2985"
+    },
+    {
+      "id": "s2-p225",
+      "pdfPage": 225,
+      "bookPage": 210,
+      "chapter": 43,
+      "kind": "grammar",
+      "file": "p225.jpg",
+      "sha256": "79f202390c04e6a54b44fdb1536c407e9d8042f4e0b6c809ebcaead1332f5081"
+    },
+    {
+      "id": "s2-p226",
+      "pdfPage": 226,
+      "bookPage": 211,
+      "chapter": 43,
+      "kind": "usage",
+      "file": "p226.jpg",
+      "sha256": "5d0de921e65ac7dca41b1ee5595a93b8959e9f032796c795788ad7cfa841ee07"
+    },
+    {
+      "id": "s2-p227",
+      "pdfPage": 227,
+      "bookPage": 212,
+      "chapter": 43,
+      "kind": "usage",
+      "file": "p227.jpg",
+      "sha256": "d5b22368b4ee9314c609f9c43a1d88348d8fc504fa7b6a24e7373518e051a82b"
+    },
+    {
+      "id": "s2-p228",
+      "pdfPage": 228,
+      "bookPage": 213,
+      "chapter": 43,
+      "kind": "dialogue",
+      "file": "p228.jpg",
+      "sha256": "c1fe048626783ad9b47417064953b454b4e3ebc05e717c48de1602ea0893cce1"
+    },
+    {
+      "id": "s2-p232",
+      "pdfPage": 232,
+      "bookPage": 217,
+      "chapter": 43,
+      "kind": "vocabulary",
+      "file": "p232.jpg",
+      "sha256": "e7b6717dec76bc433382009de674713991043bd5392004f4993743b21deaa6d6"
+    },
+    {
+      "id": "s2-p233",
+      "pdfPage": 233,
+      "bookPage": 218,
+      "chapter": 44,
+      "kind": "text",
+      "file": "p233.jpg",
+      "sha256": "23ad2326b8477bdc122dafb0c47d68b1b4d8d5acec196e45c483a6408eb6ffbd"
+    },
+    {
+      "id": "s2-p234",
+      "pdfPage": 234,
+      "bookPage": 219,
+      "chapter": 44,
+      "kind": "grammar",
+      "file": "p234.jpg",
+      "sha256": "27efe32589ad44f395e4c13245625a883f78b441e2dd28f22530d56c792687e0"
+    },
+    {
+      "id": "s2-p235",
+      "pdfPage": 235,
+      "bookPage": 220,
+      "chapter": 44,
+      "kind": "grammar",
+      "file": "p235.jpg",
+      "sha256": "49078391eaf097fe42d04011f5e282045716718743f47e46f65374364c676f19"
+    },
+    {
+      "id": "s2-p236",
+      "pdfPage": 236,
+      "bookPage": 221,
+      "chapter": 44,
+      "kind": "usage",
+      "file": "p236.jpg",
+      "sha256": "0b126aae35e4a4a3347383d30ed93fda36ec56b060d697030a1623448ad3d81b"
+    },
+    {
+      "id": "s2-p237",
+      "pdfPage": 237,
+      "bookPage": 222,
+      "chapter": 44,
+      "kind": "usage",
+      "file": "p237.jpg",
+      "sha256": "fc40a054f1b0a919ec8ba41db36d96a7cd05ea580b1403718932802e0a5c5aaa"
+    },
+    {
+      "id": "s2-p238",
+      "pdfPage": 238,
+      "bookPage": 223,
+      "chapter": 44,
+      "kind": "dialogue",
+      "file": "p238.jpg",
+      "sha256": "66228eeb5fb8cf187550aed4697b3d2172102344c6ab560db14bc4dccb67b35a"
+    },
+    {
+      "id": "s2-p242",
+      "pdfPage": 242,
+      "bookPage": 227,
+      "chapter": 44,
+      "kind": "vocabulary",
+      "file": "p242.jpg",
+      "sha256": "caf8a72dd17599178ac101403e170dbe3eb65acac748fcaac07eee7cacb39a61"
+    },
+    {
+      "id": "s2-p245",
+      "pdfPage": 245,
+      "bookPage": 230,
+      "chapter": 44,
+      "kind": "supplement",
+      "file": "p245.jpg",
+      "sha256": "6beb691eba667be2ac4524a6971402ed61866eccd25ed16d947bab0513885b40"
+    },
+    {
+      "id": "s2-p249",
+      "pdfPage": 249,
+      "bookPage": 234,
+      "chapter": 45,
+      "kind": "text",
+      "file": "p249.jpg",
+      "sha256": "bda73419647abbf5b3fbce57cb29122a88747a9f8a31a28321c86bd75adb4a10"
+    },
+    {
+      "id": "s2-p250",
+      "pdfPage": 250,
+      "bookPage": 235,
+      "chapter": 45,
+      "kind": "grammar",
+      "file": "p250.jpg",
+      "sha256": "2a9938499c49f9ea8970535c0b666b0f667654cd70bf498c869f410ad809f7e1"
+    },
+    {
+      "id": "s2-p251",
+      "pdfPage": 251,
+      "bookPage": 236,
+      "chapter": 45,
+      "kind": "grammar",
+      "file": "p251.jpg",
+      "sha256": "55997b06c0e613f9aad6dd0c5cef5f8ab8c26f7ee30249ee4f0ca3eaa8385aaa"
+    },
+    {
+      "id": "s2-p252",
+      "pdfPage": 252,
+      "bookPage": 237,
+      "chapter": 45,
+      "kind": "usage",
+      "file": "p252.jpg",
+      "sha256": "dbbfd32e3b16e72a4eb5c084382f1d32ad4b44cdc37f85a1ed195dddf5547b8e"
+    },
+    {
+      "id": "s2-p253",
+      "pdfPage": 253,
+      "bookPage": 238,
+      "chapter": 45,
+      "kind": "usage",
+      "file": "p253.jpg",
+      "sha256": "ed34135ff396f017fb35ce14cc27cfb59279eeab2ef1fc8a6f239e83419483fc"
+    },
+    {
+      "id": "s2-p254",
+      "pdfPage": 254,
+      "bookPage": 239,
+      "chapter": 45,
+      "kind": "dialogue",
+      "file": "p254.jpg",
+      "sha256": "3dc39f178745afa7fb91cdfbc2902d09b2dc9efacc3ff58465b36f1233f237d2"
+    },
+    {
+      "id": "s2-p258",
+      "pdfPage": 258,
+      "bookPage": 243,
+      "chapter": 45,
+      "kind": "vocabulary",
+      "file": "p258.jpg",
+      "sha256": "b7b9c42539121ae1c769df3df026bc4647b0a3702a4f20f54ff41b18eea03f11"
+    },
+    {
+      "id": "s2-p259",
+      "pdfPage": 259,
+      "bookPage": 244,
+      "chapter": 46,
+      "kind": "text",
+      "file": "p259.jpg",
+      "sha256": "292c34f5c07d73fb1f73e5d7b6041396f57a7e6f2607664abfc28d3a7358a347"
+    },
+    {
+      "id": "s2-p260",
+      "pdfPage": 260,
+      "bookPage": 245,
+      "chapter": 46,
+      "kind": "grammar",
+      "file": "p260.jpg",
+      "sha256": "3cb2f4b9cfdc7604682be1fe9ef5b08e0f4516fdcb2ad45b22d72ff2b2dfa9d8"
+    },
+    {
+      "id": "s2-p261",
+      "pdfPage": 261,
+      "bookPage": 246,
+      "chapter": 46,
+      "kind": "grammar",
+      "file": "p261.jpg",
+      "sha256": "5c88d024b69abfff0220a2a50ff7c7c1121df683c4ffe9ae52766885ff8e3662"
+    },
+    {
+      "id": "s2-p262",
+      "pdfPage": 262,
+      "bookPage": 247,
+      "chapter": 46,
+      "kind": "usage",
+      "file": "p262.jpg",
+      "sha256": "b86607dd6c230ea28c1b3f9efe4011184775a0d44b69d1c310bfab88bf02aac9"
+    },
+    {
+      "id": "s2-p263",
+      "pdfPage": 263,
+      "bookPage": 248,
+      "chapter": 46,
+      "kind": "usage",
+      "file": "p263.jpg",
+      "sha256": "bd8257fca2cf880c1246e9f3b5bf1f8aba188dc6494bc410bd2c45521c28e2da"
+    },
+    {
+      "id": "s2-p264",
+      "pdfPage": 264,
+      "bookPage": 249,
+      "chapter": 46,
+      "kind": "dialogue",
+      "file": "p264.jpg",
+      "sha256": "f04dcc26152cac6183fef035f7185ffd84cb88e4728575b4f360d416b4be44d1"
+    },
+    {
+      "id": "s2-p268",
+      "pdfPage": 268,
+      "bookPage": 253,
+      "chapter": 46,
+      "kind": "vocabulary",
+      "file": "p268.jpg",
+      "sha256": "36ac037cd4ac637eba61bf7c5eb4e50310d2325f7bae1096d277254a51192f3b"
+    },
+    {
+      "id": "s2-p269",
+      "pdfPage": 269,
+      "bookPage": 254,
+      "chapter": 47,
+      "kind": "text",
+      "file": "p269.jpg",
+      "sha256": "e56a6f36e4bb5843fd50ab1f5c9ff3f7389b9ac88ff6b555015c462b91dae4a7"
+    },
+    {
+      "id": "s2-p270",
+      "pdfPage": 270,
+      "bookPage": 255,
+      "chapter": 47,
+      "kind": "grammar",
+      "file": "p270.jpg",
+      "sha256": "3a8d869da9f828e122bda07c1c0868c573a943e16fd5895ae20287f798ca4f6b"
+    },
+    {
+      "id": "s2-p271",
+      "pdfPage": 271,
+      "bookPage": 256,
+      "chapter": 47,
+      "kind": "grammar",
+      "file": "p271.jpg",
+      "sha256": "17980fbc94ba808ccaf6c324326331484fa9083780d961cd3143ce64d2915345"
+    },
+    {
+      "id": "s2-p272",
+      "pdfPage": 272,
+      "bookPage": 257,
+      "chapter": 47,
+      "kind": "usage",
+      "file": "p272.jpg",
+      "sha256": "d71b3b6388dfba8e400d3417ff4c869a352d4d49c3b6d3d62fc190d6355b252f"
+    },
+    {
+      "id": "s2-p273",
+      "pdfPage": 273,
+      "bookPage": 258,
+      "chapter": 47,
+      "kind": "usage",
+      "file": "p273.jpg",
+      "sha256": "7edd52dbdd1df9f78d9d33e625b31f2d4d39cff383a689713d4b782ed4e46867"
+    },
+    {
+      "id": "s2-p274",
+      "pdfPage": 274,
+      "bookPage": 259,
+      "chapter": 47,
+      "kind": "dialogue",
+      "file": "p274.jpg",
+      "sha256": "e2fc47c72d798070b56e0204e1d55dcd002bb426e818d92a9a5fcb8c010724d3"
+    },
+    {
+      "id": "s2-p278",
+      "pdfPage": 278,
+      "bookPage": 263,
+      "chapter": 47,
+      "kind": "vocabulary",
+      "file": "p278.jpg",
+      "sha256": "92f3c16197d35a433cde783b49aca0f09b2bef68cd8b97372a5e6b23b8a9ba7a"
+    },
+    {
+      "id": "s2-p279",
+      "pdfPage": 279,
+      "bookPage": 264,
+      "chapter": 48,
+      "kind": "text",
+      "file": "p279.jpg",
+      "sha256": "1d35bfe3878310859e29515e7d084f439f2d1d838482cd6126bcdfe393a46828"
+    },
+    {
+      "id": "s2-p280",
+      "pdfPage": 280,
+      "bookPage": 265,
+      "chapter": 48,
+      "kind": "grammar",
+      "file": "p280.jpg",
+      "sha256": "6df1adea87e00d471a9a4d2988c2beb4142cb6f9b0cead777262434db4a4115a"
+    },
+    {
+      "id": "s2-p281",
+      "pdfPage": 281,
+      "bookPage": 266,
+      "chapter": 48,
+      "kind": "grammar",
+      "file": "p281.jpg",
+      "sha256": "b936085a752a95cb29723afee415648bf521ad373980109b3d71394ab3b2bb65"
+    },
+    {
+      "id": "s2-p282",
+      "pdfPage": 282,
+      "bookPage": 267,
+      "chapter": 48,
+      "kind": "usage",
+      "file": "p282.jpg",
+      "sha256": "456d598e82567efc22c441b3598defc11aa20731949c492bb3c138ad03c2f3ce"
+    },
+    {
+      "id": "s2-p283",
+      "pdfPage": 283,
+      "bookPage": 268,
+      "chapter": 48,
+      "kind": "usage",
+      "file": "p283.jpg",
+      "sha256": "ca17476af4841c55d32b3927d6062b4d3dbfdffba8f6cd4b129cd6c18cca1953"
+    },
+    {
+      "id": "s2-p284",
+      "pdfPage": 284,
+      "bookPage": 269,
+      "chapter": 48,
+      "kind": "dialogue",
+      "file": "p284.jpg",
+      "sha256": "0cf08cc7b06cae6fa54d61c254d1d2d7fe17105eb7a955b935159bbf4a698937"
+    },
+    {
+      "id": "s2-p288",
+      "pdfPage": 288,
+      "bookPage": 273,
+      "chapter": 48,
+      "kind": "vocabulary",
+      "file": "p288.jpg",
+      "sha256": "b2726c566a3c341bba6497480e31b2a0dd905336dab2a2a2e3d54ead488c7c90"
+    },
+    {
+      "id": "s2-p291",
+      "pdfPage": 291,
+      "bookPage": 276,
+      "chapter": 48,
+      "kind": "supplement",
+      "file": "p291.jpg",
+      "sha256": "f7d01dbe634f914f9471944b16d6393655778a7dab092cf2596195818d886b0a"
+    }
+  ]
+}
