@@ -5,11 +5,12 @@ import bundled from './data/curriculum.json'
 import { cleanText as clean, findWords, wordKey } from './text.mjs'
 import { indexWordExamples, reviewExamples, shuffledDeck } from './review.mjs'
 import themes from './data/themes.json'
+import FontSizePicker from './components/FontSizePicker.vue'
 import ThemePicker from './components/ThemePicker.vue'
 import StudySelect from './components/StudySelect.vue'
 const desktop = !!window.kotoba, curriculum = ref(bundled)
 // Preserve existing local records while only exposing learning preferences.
-const state = reactive({ version: 1, learned: [], saved: [], knownWords: [], answers: {}, level: 'upper', kana: true, theme: 'blue' })
+const state = reactive({ version: 1, learned: [], saved: [], knownWords: [], answers: {}, level: 'upper', kana: true, theme: 'blue', fontSize: 'small' })
 const themesOpen = ref(false)
 const ready = ref(false), page = ref('grammar'), search = ref(''), selected = ref('desu'), selectedWord = ref('私')
 const error = ref(''), toast = ref(''), speaking = ref(''), searchInput = ref(null)
@@ -137,6 +138,7 @@ function applyState(value) {
   if (!value || !['upper', 'middle', 'lower'].includes(value.level) || ['learned', 'saved', 'knownWords'].some(k => !Array.isArray(value[k]))) throw new Error('本地记录格式不正确')
   for (const key of Object.keys(state)) if (Object.hasOwn(value, key)) state[key] = value[key]
   if (!themes.some(theme => theme.id === state.theme)) state.theme = 'blue'
+  if (!['small', 'medium', 'large'].includes(state.fontSize)) state.fontSize = 'small'
 }
 function shortcut(event) {
   if (themesOpen.value) return
@@ -149,6 +151,7 @@ function shortcut(event) {
   } else if (event.key === '/' && !['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName)) { event.preventDefault(); searchInput.value?.focus() }
 }
 watch(state, () => { if (ready.value) persist() }, { deep: true })
+watch(() => state.fontSize, size => { document.documentElement.dataset.fontSize = size }, { immediate: true })
 watch(() => state.theme, id => {
   const theme = themes.find(theme => theme.id === id) || themes[0]
   document.documentElement.dataset.theme = theme.id
@@ -189,7 +192,7 @@ const Japanese = defineComponent({ props: { text: String }, setup: props => () =
   <div class="app-shell" :class="{ 'no-kana': !state.kana, 'review-mode': reviewing }">
     <main v-if="reviewing && reviewWord" class="review-stage">
       <article class="review-card" aria-label="随机单词卡片">
-        <div class="review-top"><span>{{ reviewScope }} · 随机模式</span><div class="review-top-actions"><button class="review-exit" @click="themesOpen = true" aria-label="选择主题" title="选择主题"><Palette :size="18"/></button><button class="review-exit" @click="exitReview" aria-label="退出随机模式" title="退出随机模式（Esc）"><X :size="21"/></button></div></div>
+        <div class="review-top"><span>{{ reviewScope }} · 随机模式</span><div class="review-top-actions"><FontSizePicker v-model="state.fontSize"/><button class="review-exit" @click="themesOpen = true" aria-label="选择主题" title="选择主题"><Palette :size="18"/></button><button class="review-exit" @click="exitReview" aria-label="退出随机模式" title="退出随机模式（Esc）"><X :size="21"/></button></div></div>
         <div ref="reviewExamplesPanel" class="review-content">
         <div class="review-word">
           <div class="word-title"><h1>{{ reviewWord[0] }}</h1><button class="audio-btn word-audio" :class="{ speaking: speaking === reviewWord[1] }" @click="speak(reviewWord[1])" :aria-label="'朗读：' + reviewWord[0]"><Square v-if="speaking === reviewWord[1]" :size="20"/><Volume2 v-else :size="25"/></button></div>
@@ -206,7 +209,7 @@ const Japanese = defineComponent({ props: { text: String }, setup: props => () =
       </article>
     </main>
     <template v-else>
-    <header class="app-header"><a class="brand" href="#" @click.prevent="navigate('grammar')"><img class="brand-symbol brand-icon" src="/kotoba-icon.svg" alt=""/><span>言葉 <b>Kotoba</b></span></a><nav aria-label="主导航"><button :class="{ active: page === 'grammar' }" @click="navigate('grammar')"><BookOpen :size="21"/>语法学习</button><button :class="{ active: page === 'vocabulary' }" @click="navigate('vocabulary')"><Languages :size="21"/>单词学习</button></nav><button class="theme-trigger" @click="themesOpen = true" aria-label="选择主题"><Palette :size="20"/><span>主题</span></button></header>
+    <header class="app-header"><a class="brand" href="#" @click.prevent="navigate('grammar')"><img class="brand-symbol brand-icon" src="/kotoba-icon.svg" alt=""/><span>言葉 <b>Kotoba</b></span></a><nav aria-label="主导航"><button :class="{ active: page === 'grammar' }" @click="navigate('grammar')"><BookOpen :size="21"/>语法学习</button><button :class="{ active: page === 'vocabulary' }" @click="navigate('vocabulary')"><Languages :size="21"/>单词学习</button></nav><FontSizePicker class="header-font-size" v-model="state.fontSize"/><button class="theme-trigger" @click="themesOpen = true" aria-label="选择主题"><Palette :size="20"/><span>主题</span></button></header>
     <main>
       <div v-if="error" class="error-banner" role="alert">{{ error }}<button @click="persist">重试</button></div>
       <div class="toolbar">

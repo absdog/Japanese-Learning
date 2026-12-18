@@ -1,7 +1,7 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const themes = require('../src/data/themes.json');
-const defaults = () => ({ version: 1, learned: [], saved: [], knownWords: [], answers: {}, level: 'upper', kana: true, theme: 'blue' });
+const defaults = () => ({ version: 1, learned: [], saved: [], knownWords: [], answers: {}, level: 'upper', kana: true, theme: 'blue', fontSize: 'small' });
 function validateState(value) {
   if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('学习记录格式不正确');
   for (const key of ['learned', 'saved', 'knownWords']) {
@@ -15,7 +15,7 @@ function validateState(value) {
     }
   }
   const theme = themes.some(theme => theme.id === value.theme) ? value.theme : 'blue';
-  return { version: 1, learned: [...new Set(value.learned)], saved: [...new Set(value.saved)], knownWords: [...new Set(value.knownWords)], answers, level: value.level, kana: value.kana, theme };
+  return { version: 1, learned: [...new Set(value.learned)], saved: [...new Set(value.saved)], knownWords: [...new Set(value.knownWords)], answers, level: value.level, kana: value.kana, theme, fontSize: ['small', 'medium', 'large'].includes(value.fontSize) ? value.fontSize : 'small' };
 }
 function createStore(directory) {
   const file = path.join(directory, 'progress.json');
